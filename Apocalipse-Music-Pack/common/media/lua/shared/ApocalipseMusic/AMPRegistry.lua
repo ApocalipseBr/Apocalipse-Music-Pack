@@ -22,15 +22,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_e4801b515560",
-    station = station,
-    sound = "AMP_E4801B51556012B2",
-    duration = 297,
-    artist = "(2008) This War Is Ours",
-    title = "It's Just Me",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_22fd785a66e9",
     station = station,
     sound = "AMP_22FD785A66E9D1EA",
@@ -76,15 +67,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c8bc3acfc426",
-    station = station,
-    sound = "AMP_C8BC3ACFC426B6BD",
-    duration = 267,
-    artist = "(2008) This War Is Ours",
-    title = "This War Is Ours (The Guillotine Part II)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_8d788b4b2527",
     station = station,
     sound = "AMP_8D788B4B2527D36E",
@@ -103,30 +85,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c430ba503392",
-    station = station,
-    sound = "AMP_C430BA5033920A8F",
-    duration = 361,
-    artist = "2Sonic",
-    title = "Straight To The Light Feat Destiny (Deflexx Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_f0af6c574f19",
     station = station,
     sound = "AMP_F0AF6C574F19DFAC",
     duration = 204,
     artist = "7th Heaven ft. Banderas",
     title = "This Is Your Life",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_68cd43d1c617",
-    station = station,
-    sound = "AMP_68CD43D1C6179BEE",
-    duration = 349,
-    artist = "A.C.K. & Simon Point",
-    title = "People From Ibiza 2010 (The Whiteliner Remix)",
 })
 
 ABRRadio.registerSong({
@@ -139,111 +103,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_2f53d102a388",
-    station = station,
-    sound = "AMP_2F53D102A3880831",
-    duration = 435,
-    artist = "ABC Do Sertao",
-    title = "Luiz Gonzaga AOdIOIbOARMX",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_568d82e867e3",
-    station = station,
-    sound = "AMP_568D82E867E3F6B4",
-    duration = 548,
-    artist = "Ace Ventura",
-    title = "Dark Matter",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a546d0698359",
-    station = station,
-    sound = "AMP_A546D069835921F7",
-    duration = 596,
-    artist = "Ace Ventura",
-    title = "Genesis",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d0f69631bfbc",
-    station = station,
-    sound = "AMP_D0F69631BFBC0280",
-    duration = 596,
-    artist = "Ace Ventura",
-    title = "Genesis__7d2724448bdc",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_384d8977bc43",
-    station = station,
-    sound = "AMP_384D8977BC43861E",
-    duration = 475,
-    artist = "Ace Ventura",
-    title = "Presence",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4ce0c6d21d37",
-    station = station,
-    sound = "AMP_4CE0C6D21D37E876",
-    duration = 475,
-    artist = "Ace Ventura",
-    title = "Presence__51a1908db353",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0f0d6c5947ff",
-    station = station,
-    sound = "AMP_0F0D6C5947FF34E1",
-    duration = 631,
-    artist = "ace ventura and quantize",
-    title = "high frequency-atrium",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_92e8871d4795",
-    station = station,
-    sound = "AMP_92E8871D47957535",
-    duration = 534,
-    artist = "ace ventura ft. lish",
-    title = "the light zen mechanics (remix-gem)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2e01b38843bb",
-    station = station,
-    sound = "AMP_2E01B38843BB6D4A",
-    duration = 534,
-    artist = "ace ventura ft. lish",
-    title = "the light zen mechanics (remix-gem)__8a5b0dd45493",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_da319e1cb61e",
     station = station,
     sound = "AMP_DA319E1CB61ED67A",
     duration = 201,
     artist = "Acer",
     title = "Massive Pad",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_660ca19bfd6c",
-    station = station,
-    sound = "AMP_660CA19BFD6CE9AB",
-    duration = 283,
-    artist = "activator",
-    title = "lullaby",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d9cea33aae47",
-    station = station,
-    sound = "AMP_D9CEA33AAE47E5A2",
-    duration = 308,
-    artist = "Adele ft. Robin S",
-    title = "Show Me In The Deep (DJs From Mars Classic club bootleg)",
 })
 
 ABRRadio.registerSong({
@@ -262,15 +127,6 @@ ABRRadio.registerSong({
     duration = 246,
     artist = "Akcent",
     title = "That S My Name",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8cc3ba3ebfc7",
-    station = station,
-    sound = "AMP_8CC3BA3EBFC7377B",
-    duration = 412,
-    artist = "Akcent",
-    title = "Thats My Name (Stream Dance Project Remix)",
 })
 
 ABRRadio.registerSong({
@@ -301,51 +157,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_804ccd760dd8",
-    station = station,
-    sound = "AMP_804CCD760DD86F47",
-    duration = 299,
-    artist = "Alain Bertoni ft. Jimmy Slitter",
-    title = "Come With Me Electro (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_964c5835460a",
-    station = station,
-    sound = "AMP_964C5835460A178E",
-    duration = 277,
-    artist = "Alchemist Project",
-    title = "Brasil Brasil (Extended Electro Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8d3c9bc96d9e",
-    station = station,
-    sound = "AMP_8D3C9BC96D9E9614",
-    duration = 275,
-    artist = "Alessandro Viale",
-    title = "Sweet Little Thing (Da Brozz Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1e78cb8050d8",
-    station = station,
-    sound = "AMP_1E78CB8050D80F12",
-    duration = 372,
-    artist = "Alex Chief ft. Dazsh",
-    title = "Lost Opera",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bb8055d97f27",
-    station = station,
-    sound = "AMP_BB8055D97F27BAA4",
-    duration = 369,
-    artist = "Alex Gaudino",
-    title = "Chinatown (Original Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_31f2217d2f71",
     station = station,
     sound = "AMP_31F2217D2F71442D",
@@ -373,15 +184,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c9be445eb04f",
-    station = station,
-    sound = "AMP_C9BE445EB04FD99E",
-    duration = 517,
-    artist = "Alexxa & Fillipe guerra",
-    title = "Give to me",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_8dc75c1a38d8",
     station = station,
     sound = "AMP_8DC75C1A38D89180",
@@ -397,15 +199,6 @@ ABRRadio.registerSong({
     duration = 220,
     artist = "Ali Nadem",
     title = "Electro Gladiator (v1.0 Unleash Hell)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_43b21b3f9924",
-    station = station,
-    sound = "AMP_43B21B3F9924CF2E",
-    duration = 407,
-    artist = "Ali Nadem",
-    title = "Resident Evil 6 (Original Mix)",
 })
 
 ABRRadio.registerSong({
@@ -436,39 +229,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_d330d4796a7e",
-    station = station,
-    sound = "AMP_D330D4796A7ED6E6",
-    duration = 413,
-    artist = "Alicia",
-    title = "Stereo Love (Rework Djs Open Air Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_634c866c151b",
-    station = station,
-    sound = "AMP_634C866C151BF661",
-    duration = 281,
-    artist = "Almah",
-    title = "All I Am",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_0b99f45af6c3",
     station = station,
     sound = "AMP_0B99F45AF6C3999F",
     duration = 244,
     artist = "Almah",
     title = "Beyond Tomorrow",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b1f7828d6183",
-    station = station,
-    sound = "AMP_B1F7828D61837689",
-    duration = 364,
-    artist = "Almah",
-    title = "You'll Understand",
 })
 
 ABRRadio.registerSong({
@@ -481,93 +247,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_8f8c3df5207c",
-    station = station,
-    sound = "AMP_8F8C3DF5207CD8C8",
-    duration = 329,
-    artist = "Andy Harding",
-    title = "Pentaon (Klaas remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a505ddcce8ff",
-    station = station,
-    sound = "AMP_A505DDCCE8FFA5DB",
-    duration = 293,
-    artist = "Angra",
-    title = "Arising Thunder",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7646e252a8e9",
-    station = station,
-    sound = "AMP_7646E252A8E929D8",
-    duration = 280,
-    artist = "Angra",
-    title = "Heroes of Sand",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c6c99f6d05e1",
-    station = station,
-    sound = "AMP_C6C99F6D05E185F6",
-    duration = 303,
-    artist = "Angra",
-    title = "Late Redemption",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3b6a0f1a577e",
-    station = station,
-    sound = "AMP_3B6A0F1A577EC08D",
-    duration = 310,
-    artist = "Angra",
-    title = "No Pain For The Dead",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_737496f802c7",
-    station = station,
-    sound = "AMP_737496F802C77332",
-    duration = 290,
-    artist = "Angra",
-    title = "Nova Era (Instrumental)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9c35ae5b9983",
-    station = station,
-    sound = "AMP_9C35AE5B99838E3D",
-    duration = 293,
-    artist = "Angra",
-    title = "Nova Era",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_d37050855c30",
     station = station,
     sound = "AMP_D37050855C301A42",
     duration = 274,
     artist = "Anonymous Music",
     title = "The Anonymous Occupation Alliance AOA",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1020f20b8a6d",
-    station = station,
-    sound = "AMP_1020F20B8A6D80D3",
-    duration = 323,
-    artist = "Anti-funky",
-    title = "let's go dancing (extended)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_72d2d32a0d27",
-    station = station,
-    sound = "AMP_72D2D32A0D271575",
-    duration = 318,
-    artist = "Antoine Lavenant",
-    title = "I.M.A.L (Original Mix)",
 })
 
 ABRRadio.registerSong({
@@ -598,66 +283,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_e7bb8c925633",
-    station = station,
-    sound = "AMP_E7BB8C925633C498",
-    duration = 391,
-    artist = "Armin Van Buuren",
-    title = "The Sound Of Goodbye DJ Solovey (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2906f36874cd",
-    station = station,
-    sound = "AMP_2906F36874CD4345",
-    duration = 411,
-    artist = "Armin Van Buuren ft. Sophie Ellis-Bextor",
-    title = "Not Giving Up On Love",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8ec92bf77b04",
-    station = station,
-    sound = "AMP_8EC92BF77B046103",
-    duration = 458,
-    artist = "Armin van Buuren ft. Vini Vici ft. Hilight Tribe",
-    title = "Great Spirit (Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5d045fae7624",
-    station = station,
-    sound = "AMP_5D045FAE762490E8",
-    duration = 59,
-    artist = "Arquivos Adversos",
-    title = "Pìììììììììììììììì",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_6b022565a35a",
     station = station,
     sound = "AMP_6B022565A35AD4FD",
     duration = 91,
     artist = "Ashley Tisdale",
     title = "Good To Me",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_524e16c26827",
-    station = station,
-    sound = "AMP_524E16C26827FA0E",
-    duration = 555,
-    artist = "Astrix",
-    title = "Deep Jungle Walk (320 kbps)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cad198c96dd3",
-    station = station,
-    sound = "AMP_CAD198C96DD39B63",
-    duration = 429,
-    artist = "Astroline",
-    title = "Close My Eyes (Peter Luts Remix)",
 })
 
 ABRRadio.registerSong({
@@ -679,174 +310,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_3bc99079b5af",
-    station = station,
-    sound = "AMP_3BC99079B5AF7DDB",
-    duration = 343,
-    artist = "Avenged",
-    title = "Chapter four",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8d128b01a843",
-    station = station,
-    sound = "AMP_8D128B01A8437019",
-    duration = 313,
-    artist = "avenged",
-    title = "Eternal Rest",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_188686c3260b",
-    station = station,
-    sound = "AMP_188686C3260B41B2",
-    duration = 482,
-    artist = "Avenged Sevenfold",
-    title = "A Little Piece of Heaven",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_63f0736babb4",
     station = station,
     sound = "AMP_63F0736BABB40DEF",
     duration = 234,
     artist = "Avenged Sevenfold",
     title = "Almost Easy",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0c91b12f282b",
-    station = station,
-    sound = "AMP_0C91B12F282BA636",
-    duration = 461,
-    artist = "Avenged Sevenfold",
-    title = "And All Things Will End",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3465f7cb637f",
-    station = station,
-    sound = "AMP_3465F7CB637F9065",
-    duration = 314,
-    artist = "Avenged Sevenfold",
-    title = "Bat Country",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e058b9a82d55",
-    station = station,
-    sound = "AMP_E058B9A82D5565F1",
-    duration = 341,
-    artist = "Avenged Sevenfold",
-    title = "Beast and the Harlot",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_46e96cfd9d62",
-    station = station,
-    sound = "AMP_46E96CFD9D624442",
-    duration = 343,
-    artist = "Avenged Sevenfold",
-    title = "Chapter Four",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cf978289845b",
-    station = station,
-    sound = "AMP_CF978289845B58BF",
-    duration = 301,
-    artist = "Avenged Sevenfold",
-    title = "Clairvoyant Disease",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a0f58fec1050",
-    station = station,
-    sound = "AMP_A0F58FEC105077D0",
-    duration = 329,
-    artist = "Avenged sevenfold",
-    title = "Danger Line",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_73a1e2432ab4",
-    station = station,
-    sound = "AMP_73A1E2432AB44C93",
-    duration = 339,
-    artist = "Avenged Sevenfold",
-    title = "Desecrate Through Reverance",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6bf3e54943d7",
-    station = station,
-    sound = "AMP_6BF3E54943D74B77",
-    duration = 313,
-    artist = "Avenged Sevenfold",
-    title = "Eternal Rest",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_39a6ae0a0f95",
-    station = station,
-    sound = "AMP_39A6AE0A0F9572EE",
-    duration = 539,
-    artist = "Avenged Sevenfold",
-    title = "I Wont See You Tonight Part 1",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8398b15203e9",
-    station = station,
-    sound = "AMP_8398B15203E94A81",
-    duration = 285,
-    artist = "Avenged Sevenfold",
-    title = "I Wont See You Tonight Part 2",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d42a72810bdf",
-    station = station,
-    sound = "AMP_D42A72810BDF7C0B",
-    duration = 370,
-    artist = "Avenged Sevenfold",
-    title = "Radiant Eclipse",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d51efceb7d38",
-    station = station,
-    sound = "AMP_D51EFCEB7D38A12F",
-    duration = 367,
-    artist = "Avenged Sevenfold",
-    title = "Remenissions",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dec465b54653",
-    station = station,
-    sound = "AMP_DEC465B54653534D",
-    duration = 289,
-    artist = "Avenged Sevenfold",
-    title = "Scream",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d51092a14062",
-    station = station,
-    sound = "AMP_D51092A14062EF38",
-    duration = 421,
-    artist = "Avenged Sevenfold",
-    title = "Second Heartbeat",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7abfdc102cf5",
-    station = station,
-    sound = "AMP_7ABFDC102CF5C1ED",
-    duration = 284,
-    artist = "Avenged Sevenfold",
-    title = "Unholy Confessions",
 })
 
 ABRRadio.registerSong({
@@ -913,15 +382,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_5fbbebc89899",
-    station = station,
-    sound = "AMP_5FBBEBC89899296A",
-    duration = 315,
-    artist = "Bass Kleph Stellar MC",
-    title = "Spend My Money Cherry Coke Maximo (Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_5395c91e24f5",
     station = station,
     sound = "AMP_5395C91E24F5E5E1",
@@ -940,30 +400,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9fc98bc7a2ab",
-    station = station,
-    sound = "AMP_9FC98BC7A2ABF45B",
-    duration = 301,
-    artist = "Basshunter",
-    title = "Boten Anna 2010 (Greysound Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_887dd9597ad9",
     station = station,
     sound = "AMP_887DD9597AD9BA5D",
     duration = 130,
     artist = "basshunter",
     title = "camilla",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8a446b388dff",
-    station = station,
-    sound = "AMP_8A446B388DFF8B5B",
-    duration = 344,
-    artist = "Basshunter",
-    title = "DotA (Remix)",
 })
 
 ABRRadio.registerSong({
@@ -994,24 +436,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_1bd360eb3c93",
-    station = station,
-    sound = "AMP_1BD360EB3C938106",
-    duration = 433,
-    artist = "Basshunter",
-    title = "Sandstorm",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d68f97186692",
-    station = station,
-    sound = "AMP_D68F971866928E85",
-    duration = 297,
-    artist = "Basshunter",
-    title = "shut the fuck up",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_e9f2e23da716",
     station = station,
     sound = "AMP_E9F2E23DA7163E63",
@@ -1036,96 +460,6 @@ ABRRadio.registerSong({
     duration = 190,
     artist = "Basshunter ft. Dani mata",
     title = "al final",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e7fba0843e23",
-    station = station,
-    sound = "AMP_E7FBA0843E23F6EB",
-    duration = 335,
-    artist = "Bassive ft. Steep Bass Project",
-    title = "Sucker (Original mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6a3714c7f547",
-    station = station,
-    sound = "AMP_6A3714C7F547FF36",
-    duration = 555,
-    artist = "Beattraax",
-    title = "Project Well (Van Date Club Remix 2010)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_74062e6d7b3d",
-    station = station,
-    sound = "AMP_74062E6D7B3DCCA2",
-    duration = 403,
-    artist = "Belik boom",
-    title = "Avada kadabra Wave",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_de611e874631",
-    station = station,
-    sound = "AMP_DE611E8746318520",
-    duration = 461,
-    artist = "Belik Boom",
-    title = "Leonidas (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c09e20bbc7ef",
-    station = station,
-    sound = "AMP_C09E20BBC7EF0552",
-    duration = 449,
-    artist = "Belik boom",
-    title = "toccata",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d447bba008c9",
-    station = station,
-    sound = "AMP_D447BBA008C92CB0",
-    duration = 413,
-    artist = "Benny benassi",
-    title = "Psytisfaction (skazi remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f593736764d6",
-    station = station,
-    sound = "AMP_F593736764D6AD2E",
-    duration = 308,
-    artist = "Benny Benassi ft. Gary Go",
-    title = "Cinema (Skrillex Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d2e9b9fb1fb3",
-    station = station,
-    sound = "AMP_D2E9B9FB1FB38222",
-    duration = 365,
-    artist = "Benny Benassi ft. T-Pain",
-    title = "Electroman (Dub Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_47dea5ef86de",
-    station = station,
-    sound = "AMP_47DEA5EF86DE20BF",
-    duration = 355,
-    artist = "Benny Benassi Pres. The Biz",
-    title = "Satisfaction (Dada Life Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5e982d8addb6",
-    station = station,
-    sound = "AMP_5E982D8ADDB6B85A",
-    duration = 247,
-    artist = "Benny Bennasi",
-    title = "Satisfaction",
 })
 
 ABRRadio.registerSong({
@@ -1174,15 +508,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_d0038e2a84ff",
-    station = station,
-    sound = "AMP_D0038E2A84FFF6A8",
-    duration = 370,
-    artist = "Black Eyed Peas",
-    title = "Don't Stop The Party (Extended Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_2c9e6189009e",
     station = station,
     sound = "AMP_2C9E6189009E3A46",
@@ -1210,57 +535,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_430e2d4857a0",
-    station = station,
-    sound = "AMP_430E2D4857A05B99",
-    duration = 309,
-    artist = "Black wings project",
-    title = "Are u ready (original mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3b670eb1ee64",
-    station = station,
-    sound = "AMP_3B670EB1EE64A7D5",
-    duration = 407,
-    artist = "Blastoyz",
-    title = "Parvati Valley",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8d2a14a03865",
-    station = station,
-    sound = "AMP_8D2A14A03865E899",
-    duration = 423,
-    artist = "Blastoyz Upgrade",
-    title = "Moments Avaliable Now",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_318306f85e3a",
-    station = station,
-    sound = "AMP_318306F85E3AAD9A",
-    duration = 432,
-    artist = "BLiSS",
-    title = "Goash 101",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_1f9a04338f64",
     station = station,
     sound = "AMP_1F9A04338F64EA2F",
     duration = 197,
     artist = "Bob Cinclair & Cutee B ft. Dollarman & Big Ali ft. Maked",
     title = "Rock This Party",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_67f4d4181068",
-    station = station,
-    sound = "AMP_67F4D4181068C53E",
-    duration = 291,
-    artist = "Bob Cinclair ft. Gary Pine",
-    title = "Love Generation",
 })
 
 ABRRadio.registerSong({
@@ -1282,39 +562,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_fbc69870ab81",
-    station = station,
-    sound = "AMP_FBC69870AB81B189",
-    duration = 432,
-    artist = "Bob Marley",
-    title = "Is this love Leonardo Lira (Bootleg Psytrance festival video edit)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_771d32f39778",
     station = station,
     sound = "AMP_771D32F397781181",
     duration = 254,
     artist = "Bob Sinclair",
     title = "Give a lil' Love",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_70f9cfe6743b",
-    station = station,
-    sound = "AMP_70F9CFE6743B900D",
-    duration = 297,
-    artist = "Bob Sinclar & Cutee B ft. Gary Pine and Dollarman",
-    title = "Sound of freedom (club mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f56b055391fa",
-    station = station,
-    sound = "AMP_F56B055391FAB3D5",
-    duration = 329,
-    artist = "Bodyrox ft. Luciana",
-    title = "Yeah Yeah Rico m's (Remix)",
 })
 
 ABRRadio.registerSong({
@@ -1336,57 +589,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_e73614d2729c",
-    station = station,
-    sound = "AMP_E73614D2729C2F8A",
-    duration = 307,
-    artist = "Bon Jovi",
-    title = "You Give Love a Bad Name (Tony Pryde Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_49a2cd3d0515",
     station = station,
     sound = "AMP_49A2CD3D0515267C",
     duration = 150,
     artist = "BONUS F.S.M.D",
     title = "FUCK YOU",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0a71d2d9a712",
-    station = station,
-    sound = "AMP_0A71D2D9A71230AC",
-    duration = 361,
-    artist = "BONUS F.S.M.D",
-    title = "Suddenly (Double Deejays Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0c8f7d7edebd",
-    station = station,
-    sound = "AMP_0C8F7D7EDEBD9BF3",
-    duration = 418,
-    artist = "Brainiac",
-    title = "The Greatest Story Ever Told (Unreleased) -KMx",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_98b9031883fb",
-    station = station,
-    sound = "AMP_98B9031883FB7979",
-    duration = 535,
-    artist = "Brainiac ft. Ground Control",
-    title = "Munich 2 Rio by nekhbet",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9fdfa864c0c3",
-    station = station,
-    sound = "AMP_9FDFA864C0C3C0AB",
-    duration = 535,
-    artist = "Brainiac ft. Ground Control",
-    title = "Munich 2 Rio by nekhbet__77407d966a3a",
 })
 
 ABRRadio.registerSong({
@@ -1405,24 +613,6 @@ ABRRadio.registerSong({
     duration = 247,
     artist = "Britney Spears",
     title = "gime more wma",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5c151136adec",
-    station = station,
-    sound = "AMP_5C151136ADEC1AA5",
-    duration = 343,
-    artist = "Britney Spears",
-    title = "Hold It Against (Robson Michel Extended Version)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8197b0754e00",
-    station = station,
-    sound = "AMP_8197B0754E00CA48",
-    duration = 316,
-    artist = "Britney Spears",
-    title = "Hold It Against Me (Dirty Alcorz Remix)",
 })
 
 ABRRadio.registerSong({
@@ -1489,48 +679,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b17371a91804",
-    station = station,
-    sound = "AMP_B17371A918047F69",
-    duration = 456,
-    artist = "Captain Hook ft. Freedom Fighters",
-    title = "Marshmallows",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f60c3707b895",
-    station = station,
-    sound = "AMP_F60C3707B895CCC4",
-    duration = 320,
-    artist = "Carl Cox",
-    title = "I Love Techno",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_41a180cce010",
     station = station,
     sound = "AMP_41A180CCE010B56B",
     duration = 201,
     artist = "Cascada",
     title = "Every Time We Touch",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_24adf6520288",
-    station = station,
-    sound = "AMP_24ADF652028884E4",
-    duration = 474,
-    artist = "Celldweller",
-    title = "Switchback (Growling Machines Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e7c9f180bcbd",
-    station = station,
-    sound = "AMP_E7C9F180BCBD9203",
-    duration = 433,
-    artist = "Celldweller ft. Rico M's ft. Growling Machines",
-    title = "Switchback mix",
 })
 
 ABRRadio.registerSong({
@@ -1558,15 +712,6 @@ ABRRadio.registerSong({
     duration = 249,
     artist = "Chamillionarie ft. Krayzie bone",
     title = "Ridin'",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_aae0f5119e24",
-    station = station,
-    sound = "AMP_AAE0F5119E24D9C8",
-    duration = 371,
-    artist = "Charlee",
-    title = "boy like you (Vinyl Shakers Remix)",
 })
 
 ABRRadio.registerSong({
@@ -1606,66 +751,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_7e522c492e73",
-    station = station,
-    sound = "AMP_7E522C492E73A27B",
-    duration = 360,
-    artist = "Charlie Darker",
-    title = "Astromarx (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_620e07afda37",
-    station = station,
-    sound = "AMP_620E07AFDA37B8D1",
-    duration = 274,
-    artist = "Cher",
-    title = "Belive (DJ Ivan Club Remix 2010)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7a9648877be2",
-    station = station,
-    sound = "AMP_7A9648877BE280C6",
-    duration = 275,
-    artist = "Chris Brown",
-    title = "Beautiful People (DJ Mauro Ferrer Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_0e18327661a1",
     station = station,
     sound = "AMP_0E18327661A1EC65",
     duration = 230,
     artist = "Chris Brown",
     title = "Turn Up The Music",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a7c4bb7dbf82",
-    station = station,
-    sound = "AMP_A7C4BB7DBF824942",
-    duration = 336,
-    artist = "Christopher S Mike Candys ft. MC X-Large",
-    title = "Keep On Rockin (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4cf2288884ca",
-    station = station,
-    sound = "AMP_4CF2288884CADA8C",
-    duration = 333,
-    artist = "Chrizz Luvly",
-    title = "Dirty Crayzzy Original",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1143749d138d",
-    station = station,
-    sound = "AMP_1143749D138DB4F9",
-    duration = 379,
-    artist = "Chrizz Luvly",
-    title = "I Wont Give Up (Original Mix Dirty House Army)",
 })
 
 ABRRadio.registerSong({
@@ -1687,57 +778,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_35491ad77c49",
-    station = station,
-    sound = "AMP_35491AD77C49ADB3",
-    duration = 407,
-    artist = "Chuckie ft. LMFAO",
-    title = "Let the Bass Kick In Miami Bitch (DJ Inphinity mashup remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ec8c234bb445",
-    station = station,
-    sound = "AMP_EC8C234BB4452A0D",
-    duration = 394,
-    artist = "Club Crusaders",
-    title = "Live It Up DJs From Mars (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_83902af62129",
-    station = station,
-    sound = "AMP_83902AF621295C84",
-    duration = 465,
-    artist = "clubbers",
-    title = "Children",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_32b99ae2ef83",
     station = station,
     sound = "AMP_32B99AE2EF8395D6",
     duration = 245,
     artist = "Coldplay",
     title = "viva la vida",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c9d5807f4b1d",
-    station = station,
-    sound = "AMP_C9D5807F4B1DC530",
-    duration = 280,
-    artist = "Cone Crew Diretoria",
-    title = "O Mundo d Voltas (Alt 2)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_24ba8ef00ad9",
-    station = station,
-    sound = "AMP_24BA8EF00AD9DED2",
-    duration = 280,
-    artist = "Cone Crew Diretoria",
-    title = "O Mundo d Voltas",
 })
 
 ABRRadio.registerSong({
@@ -1750,102 +796,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_197499dea5cc",
-    station = station,
-    sound = "AMP_197499DEA5CC9CE0",
-    duration = 386,
-    artist = "Cone Crew Diretoria",
-    title = "Sem a Planta",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c144cac70890",
-    station = station,
-    sound = "AMP_C144CAC708908931",
-    duration = 386,
-    artist = "Cone Crew Diretoria",
-    title = "Sem a Planta__660ef884aec9",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_efa3beb5831e",
-    station = station,
-    sound = "AMP_EFA3BEB5831E3BD9",
-    duration = 318,
-    artist = "ConeCrewDiretoria",
-    title = "Calma na Alma",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fbe1cdd045ab",
-    station = station,
-    sound = "AMP_FBE1CDD045AB8DDB",
-    duration = 318,
-    artist = "ConeCrewDiretoria",
-    title = "Calma na Alma__67821c9e277f",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bc8862b4bc42",
-    station = station,
-    sound = "AMP_BC8862B4BC4219C9",
-    duration = 393,
-    artist = "Cool Project",
-    title = "Myaso Music Ver 5.0 (Funky Beat)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_749499c533a4",
-    station = station,
-    sound = "AMP_749499C533A4465A",
-    duration = 265,
-    artist = "Cool Project",
-    title = "MYaSO MUSIC ver 8.0 (Dj LeD RemiX)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5c4147014cb6",
-    station = station,
-    sound = "AMP_5C4147014CB692C2",
-    duration = 328,
-    artist = "Cosmic Gate",
-    title = "Exploration Of Space 2K7 (Raindropz! Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2f500f8ed98b",
-    station = station,
-    sound = "AMP_2F500F8ED98BC0AC",
-    duration = 460,
-    artist = "Counter-Strike",
-    title = "Dj Aligator",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_52c85756c706",
-    station = station,
-    sound = "AMP_52C85756C706DBAB",
-    duration = 253,
-    artist = "Counter-Strike",
-    title = "Dj Daniel Mix Part. Dj Sonny",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_852ab9f42cd8",
     station = station,
     sound = "AMP_852AB9F42CD8C647",
     duration = 109,
     artist = "Counter-Strike",
     title = "Dj Isaque Guanabara",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_af1fd6bae7ed",
-    station = station,
-    sound = "AMP_AF1FD6BAE7ED6EAA",
-    duration = 251,
-    artist = "COUNTERSTRIKE",
-    title = "Techno Mix",
 })
 
 ABRRadio.registerSong({
@@ -1867,24 +823,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_7e8749f6a2b3",
-    station = station,
-    sound = "AMP_7E8749F6A2B31A64",
-    duration = 286,
-    artist = "CS Project & Mateus.H",
-    title = "Kcshishi no Setranocey (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_68f60c55e9c7",
-    station = station,
-    sound = "AMP_68F60C55E9C70077",
-    duration = 270,
-    artist = "Cyberpunkers",
-    title = "Check this out",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_51db77eefb56",
     station = station,
     sound = "AMP_51DB77EEFB56A4B2",
@@ -1903,120 +841,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_ca2a66e3964a",
-    station = station,
-    sound = "AMP_CA2A66E3964A39A6",
-    duration = 530,
-    artist = "D-Devils",
-    title = "Judgement Day (Kamx Vs. Dirt Devils Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_285ad111cebc",
-    station = station,
-    sound = "AMP_285AD111CEBC8E20",
-    duration = 309,
-    artist = "D-Devils",
-    title = "Judgement Day",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a608e6b29d6d",
-    station = station,
-    sound = "AMP_A608E6B29D6D5042",
-    duration = 249,
-    artist = "Da Singh RP ft. Alchemist Project",
-    title = "All I Want (Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e97e1f4437dc",
-    station = station,
-    sound = "AMP_E97E1F4437DC5463",
-    duration = 378,
-    artist = "Dada Life",
-    title = "Rolling Stone T-Shirt (Cazzette Approaching Starry Homes Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_691e0b933891",
-    station = station,
-    sound = "AMP_691E0B933891B989",
-    duration = 274,
-    artist = "Dada Life",
-    title = "Unleash The Fuckin' Dada (Dirtyloud Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_baf62c62f852",
     station = station,
     sound = "AMP_BAF62C62F852A452",
     duration = 173,
     artist = "Daddy yanke",
     title = "Gasolina",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2ccb0cb356c1",
-    station = station,
-    sound = "AMP_2CCB0CB356C10853",
-    duration = 299,
-    artist = "Daft Punk",
-    title = "Harder, Better, Faster, Stronger (St. Beethoven Remix) (Home-made Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0d48fb59b5a5",
-    station = station,
-    sound = "AMP_0D48FB59B5A514E9",
-    duration = 368,
-    artist = "Daft punk",
-    title = "one more time",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d2c05330c867",
-    station = station,
-    sound = "AMP_D2C05330C8674F19",
-    duration = 261,
-    artist = "Daniel Fox",
-    title = "WTF",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4be69acabf59",
-    station = station,
-    sound = "AMP_4BE69ACABF59DD0A",
-    duration = 348,
-    artist = "Danny Fernandes",
-    title = "Take Me Away Benny Benassi (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_44cabf00cd2b",
-    station = station,
-    sound = "AMP_44CABF00CD2B37EE",
-    duration = 337,
-    artist = "Danzel",
-    title = "Put Your Hands Up In The Air (Solovey Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7d9839b730bf",
-    station = station,
-    sound = "AMP_7D9839B730BFF8A7",
-    duration = 464,
-    artist = "Dapanji",
-    title = "Virus Detected",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_75642cedf634",
-    station = station,
-    sound = "AMP_75642CEDF6343AAA",
-    duration = 464,
-    artist = "Dapanji",
-    title = "Virus Detected__5bd3a34d4421",
 })
 
 ABRRadio.registerSong({
@@ -2074,24 +904,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9fa278d447cb",
-    station = station,
-    sound = "AMP_9FA278D447CBE224",
-    duration = 285,
-    artist = "DC Breaks, Skism",
-    title = "Killer Ft. Dee Freer (Tantrum Desire Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7590cfd13ec9",
-    station = station,
-    sound = "AMP_7590CFD13EC9697E",
-    duration = 488,
-    artist = "Dee Dee",
-    title = "Forever (Ian an Dahl Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_99dd487ea61c",
     station = station,
     sound = "AMP_99DD487EA61CA5D8",
@@ -2116,33 +928,6 @@ ABRRadio.registerSong({
     duration = 188,
     artist = "Depeche Mode",
     title = "Enjoy The Silence",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_29b254bc07ef",
-    station = station,
-    sound = "AMP_29B254BC07EF4C91",
-    duration = 383,
-    artist = "Desaparecidos",
-    title = "Follow You (Robson Michel Extended Version)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7a6f673377a7",
-    station = station,
-    sound = "AMP_7A6F673377A76276",
-    duration = 304,
-    artist = "Desaparecidos",
-    title = "Follow You",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d919f574fa17",
-    station = station,
-    sound = "AMP_D919F574FA175449",
-    duration = 350,
-    artist = "Desaparecidos",
-    title = "Ibiza",
 })
 
 ABRRadio.registerSong({
@@ -2209,30 +994,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_7983b682659c",
-    station = station,
-    sound = "AMP_7983B682659CD478",
-    duration = 274,
-    artist = "Deuce",
-    title = "Freaky Now (Feat. Truth & Jeffree Star)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_424e4f6b9de7",
     station = station,
     sound = "AMP_424E4F6B9DE79AD6",
     duration = 235,
     artist = "Deuce",
     title = "Gravestone",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b04c1a3797f9",
-    station = station,
-    sound = "AMP_B04C1A3797F9D3A4",
-    duration = 258,
-    artist = "Deuce",
-    title = "Help Me",
 })
 
 ABRRadio.registerSong({
@@ -2254,39 +1021,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_726a5502653a",
-    station = station,
-    sound = "AMP_726A5502653A4AEE",
-    duration = 289,
-    artist = "Deuce",
-    title = "Lets Get It Crackin (Feat. Jeffree Star)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_5ab8f74290ff",
     station = station,
     sound = "AMP_5AB8F74290FF9B58",
     duration = 186,
     artist = "Deuce",
     title = "No 5",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3028f7f82749",
-    station = station,
-    sound = "AMP_3028F7F827494794",
-    duration = 326,
-    artist = "Deuce",
-    title = "Nobody Likes Me (Feat. Truth & Ronnie Radke)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d51f867df3ca",
-    station = station,
-    sound = "AMP_D51F867DF3CA0F37",
-    duration = 258,
-    artist = "Deuce",
-    title = "Now You See My Life (Feat. Skee-Lo)",
 })
 
 ABRRadio.registerSong({
@@ -2317,15 +1057,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c825f3806d3e",
-    station = station,
-    sound = "AMP_C825F3806D3E5471",
-    duration = 284,
-    artist = "Deuce",
-    title = "Till I Drop (Feat. Truth, Gadget & Veze Skante)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_dfab7a8e0e3a",
     station = station,
     sound = "AMP_DFAB7A8E0E3A2211",
@@ -2335,48 +1066,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b82710a296f3",
-    station = station,
-    sound = "AMP_B82710A296F32654",
-    duration = 263,
-    artist = "Deuce",
-    title = "When We Ride",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_658038f4689f",
     station = station,
     sound = "AMP_658038F4689F6A1A",
     duration = 234,
     artist = "Diablo 2",
     title = "Decard Cain rap",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e6b6bbf2a1ad",
-    station = station,
-    sound = "AMP_E6B6BBF2A1AD089A",
-    duration = 274,
-    artist = "Diego Dialucci",
-    title = "Fuck (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f06690ed3264",
-    station = station,
-    sound = "AMP_F06690ED32643953",
-    duration = 328,
-    artist = "DIGITAL COSMIC DISCO",
-    title = "Black Thunder",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6190ce684099",
-    station = station,
-    sound = "AMP_6190CE684099F30D",
-    duration = 312,
-    artist = "Dimitry G.",
-    title = "Action Panda (Serial Killer Sound v1)",
 })
 
 ABRRadio.registerSong({
@@ -2461,129 +1156,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_8289074e6201",
-    station = station,
-    sound = "AMP_8289074E6201A449",
-    duration = 364,
-    artist = "Dirty Impact ft. Chris Antonio",
-    title = "I Say You (Liten Van Huis Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cc155ee48e62",
-    station = station,
-    sound = "AMP_CC155EE48E62F15E",
-    duration = 330,
-    artist = "Discotronic",
-    title = "Tricky Disco 2010 Guaranna Project (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e1cdb8e63aea",
-    station = station,
-    sound = "AMP_E1CDB8E63AEA60FD",
-    duration = 375,
-    artist = "Disturbed",
-    title = "Down With The Sickness (SubVibe Drumstep Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_984c75447fa5",
-    station = station,
-    sound = "AMP_984C75447FA5E985",
-    duration = 279,
-    artist = "Disturbed",
-    title = "Down With The Sickness",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_eb23e5af1b68",
     station = station,
     sound = "AMP_EB23E5AF1B6803DA",
     duration = 248,
     artist = "Disturbed",
     title = "Stricken",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_13d4ed497197",
-    station = station,
-    sound = "AMP_13D4ED497197A684",
-    duration = 391,
-    artist = "Dj Antoine",
-    title = "B-Side You Christopher S (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_34150fcf5050",
-    station = station,
-    sound = "AMP_34150FCF5050D8FE",
-    duration = 266,
-    artist = "Dj Antoine",
-    title = "Hello Again (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b87c81d91e63",
-    station = station,
-    sound = "AMP_B87C81D91E631B8A",
-    duration = 332,
-    artist = "Dj Antoine",
-    title = "This time",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3156bb8ba97a",
-    station = station,
-    sound = "AMP_3156BB8BA97AF33D",
-    duration = 314,
-    artist = "Dj Antoine",
-    title = "Work it out (klaas remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_edb32cbe9533",
-    station = station,
-    sound = "AMP_EDB32CBE95330B06",
-    duration = 377,
-    artist = "Dj Antoine",
-    title = "Work It",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fe26701ba801",
-    station = station,
-    sound = "AMP_FE26701BA801E9F5",
-    duration = 369,
-    artist = "Dj Antoine ft. Mad mark ft. Pasha sneg",
-    title = "Out of the dark (club mix 2008)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_70459b8d58aa",
-    station = station,
-    sound = "AMP_70459B8D58AA190A",
-    duration = 381,
-    artist = "Dj Antonie",
-    title = "This time (klass remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_132fc002277a",
-    station = station,
-    sound = "AMP_132FC002277AA2AF",
-    duration = 318,
-    artist = "Dj Antonie",
-    title = "This Time",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_892574e256fb",
-    station = station,
-    sound = "AMP_892574E256FB5C11",
-    duration = 265,
-    artist = "DJ Cali (Dan Balan",
-    title = "Justify Sex) DJ Cali",
 })
 
 ABRRadio.registerSong({
@@ -2605,48 +1183,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_f62fc5d3841e",
-    station = station,
-    sound = "AMP_F62FC5D3841E73BE",
-    duration = 342,
-    artist = "Dj Ellan",
-    title = "The Final Countdown 2007 (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c26095f2c6c1",
-    station = station,
-    sound = "AMP_C26095F2C6C1D829",
-    duration = 326,
-    artist = "DJ Encore ft. Engelina",
-    title = "I See Right (Through To You)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dc9cca4cc229",
-    station = station,
-    sound = "AMP_DC9CCA4CC229D2B2",
-    duration = 338,
-    artist = "Dj Gabry Ponte",
-    title = "La Bambolina",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_98145f1ada4d",
     station = station,
     sound = "AMP_98145F1ADA4D0EC2",
     duration = 228,
     artist = "DJ Gabry Ponte",
     title = "This is my",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_62f7a44dbe93",
-    station = station,
-    sound = "AMP_62F7A44DBE93E7D6",
-    duration = 306,
-    artist = "DJ Gollum ft. Akustikrausch",
-    title = "Benzin Im Blut (Pulsedriver Remix)",
 })
 
 ABRRadio.registerSong({
@@ -2683,15 +1225,6 @@ ABRRadio.registerSong({
     duration = 193,
     artist = "DJ Kosmonova",
     title = "Heaven's Gate",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ca2dac722b5a",
-    station = station,
-    sound = "AMP_CA2DAC722B5A82EB",
-    duration = 260,
-    artist = "Dj kosmonova",
-    title = "Take Me Away (Club Mix)",
 })
 
 ABRRadio.registerSong({
@@ -2767,66 +1300,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_ae99fd99d787",
-    station = station,
-    sound = "AMP_AE99FD99D7878551",
-    duration = 589,
-    artist = "Dj mangoo",
-    title = "trance mega mix",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_8398ad2c6007",
     station = station,
     sound = "AMP_8398AD2C6007539A",
     duration = 208,
     artist = "dj mangoo",
     title = "you are my fantasy",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ee4cc7eae910",
-    station = station,
-    sound = "AMP_EE4CC7EAE91013C8",
-    duration = 1618,
-    artist = "Dj Marco Floripa",
-    title = "SET FREE STEP MAIO 2010 BY DJ MARCO FLORIPA",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_aca5e519ff7e",
-    station = station,
-    sound = "AMP_ACA5E519FF7E72F1",
-    duration = 376,
-    artist = "DJ Mikesh",
-    title = "No Good Gordon and Doyle (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3f54dc439f24",
-    station = station,
-    sound = "AMP_3F54DC439F24B240",
-    duration = 280,
-    artist = "Dj Next",
-    title = "Hit Leta (Electro 2010)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0b3e06c3306e",
-    station = station,
-    sound = "AMP_0B3E06C3306E698A",
-    duration = 289,
-    artist = "Dj Progse",
-    title = "Dance Nation",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f5a6e6e8f6b0",
-    station = station,
-    sound = "AMP_F5A6E6E8F6B08C36",
-    duration = 300,
-    artist = "DJ Progse",
-    title = "Frost DJ Vanx (Remix)",
 })
 
 ABRRadio.registerSong({
@@ -2857,84 +1336,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c9c7cd0ffad0",
-    station = station,
-    sound = "AMP_C9C7CD0FFAD02C04",
-    duration = 3929,
-    artist = "DJ SET",
-    title = "RafaelPacheco VS NuckT - Progressivamente",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fee898e30b3c",
-    station = station,
-    sound = "AMP_FEE898E30B3C0C40",
-    duration = 3929,
-    artist = "DJ SET",
-    title = "RafaelPacheco VS NuckT - Progressivamente__29abc5e27828",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fbe8e5802d7c",
-    station = station,
-    sound = "AMP_FBE8E5802D7C3AA8",
-    duration = 275,
-    artist = "DJ Solovey",
-    title = "Love jesus",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_96793384acba",
-    station = station,
-    sound = "AMP_96793384ACBA6069",
-    duration = 446,
-    artist = "DJ Tiesto",
-    title = "Adagio For Strings",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_270b000e13b5",
-    station = station,
-    sound = "AMP_270B000E13B502F0",
-    duration = 335,
-    artist = "DJ Tiesto",
-    title = "Counter-Strike (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0ec6ef96fe2c",
-    station = station,
-    sound = "AMP_0EC6EF96FE2C25BC",
-    duration = 356,
-    artist = "Dj Tiesto",
-    title = "Extacy",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fed07025a45f",
-    station = station,
-    sound = "AMP_FED07025A45FC190",
-    duration = 469,
-    artist = "Dj Tiesto",
-    title = "In The Dark (Dirty South Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_2e478b58dc0f",
     station = station,
     sound = "AMP_2E478B58DC0F6D23",
     duration = 212,
     artist = "Dj Tom Hopkins ft. Samara",
     title = "Destiny",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f5655a4ef181",
-    station = station,
-    sound = "AMP_F5655A4EF1812ECB",
-    duration = 286,
-    artist = "DJ WaY",
-    title = "Final Blast",
 })
 
 ABRRadio.registerSong({
@@ -2947,66 +1354,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9e9dc97e6d0d",
-    station = station,
-    sound = "AMP_9E9DC97E6D0D1879",
-    duration = 348,
-    artist = "Doktor Froid",
-    title = "Alcohol Drugs (Original Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_6d45f65af865",
     station = station,
     sound = "AMP_6D45F65AF8659088",
     duration = 63,
     artist = "Don Omar ft. Lucenzo",
     title = "Danza Kuduro",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f1b5c2bc45e8",
-    station = station,
-    sound = "AMP_F1B5C2BC45E846D2",
-    duration = 320,
-    artist = "Downloads lokos",
-    title = "My Mom (Prod. Dr. Dre)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0e5577a222af",
-    station = station,
-    sound = "AMP_0E5577A222AFCFF7",
-    duration = 284,
-    artist = "Dr. Alban",
-    title = "It's My Life (ChanGa RemiX Promixer DJ)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_151c8ffe82de",
-    station = station,
-    sound = "AMP_151C8FFE82DEFF70",
-    duration = 465,
-    artist = "Dragonforce",
-    title = "Operation Ground and Pound",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dcac845d701c",
-    station = station,
-    sound = "AMP_DCAC845D701C34C2",
-    duration = 473,
-    artist = "Dragonforce",
-    title = "Revolution Deathsquad",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_07886fb91302",
-    station = station,
-    sound = "AMP_07886FB91302DADB",
-    duration = 442,
-    artist = "Dragonforce",
-    title = "Through the fire and flames",
 })
 
 ABRRadio.registerSong({
@@ -3019,111 +1372,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_2bafb7aede3d",
-    station = station,
-    sound = "AMP_2BAFB7AEDE3D0DCC",
-    duration = 275,
-    artist = "East Clubbers",
-    title = "Beat Is Coming",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dd975de6d093",
-    station = station,
-    sound = "AMP_DD975DE6D0932255",
-    duration = 324,
-    artist = "East Clubbers",
-    title = "Happy (Club Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fbf4fb8b6169",
-    station = station,
-    sound = "AMP_FBF4FB8B616915D0",
-    duration = 263,
-    artist = "Edguy",
-    title = "King Of Fools",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d2b4752c881d",
-    station = station,
-    sound = "AMP_D2B4752C881DB9BD",
-    duration = 346,
-    artist = "Edguy",
-    title = "Mysteria",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6f0e53965a2b",
-    station = station,
-    sound = "AMP_6F0E53965A2B5BEC",
-    duration = 332,
-    artist = "Edguy",
-    title = "The Headless Game",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_873b5df860ec",
-    station = station,
-    sound = "AMP_873B5DF860EC445C",
-    duration = 368,
-    artist = "Edguy",
-    title = "Vain Glory Opera (Alt 2)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_44b56735f95c",
-    station = station,
-    sound = "AMP_44B56735F95CBEF0",
-    duration = 368,
-    artist = "Edguy",
-    title = "Vain Glory Opera",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_eeb84e11339f",
-    station = station,
-    sound = "AMP_EEB84E11339FBBE5",
-    duration = 322,
-    artist = "Edward Maya ft. Alicia",
-    title = "Stereo Love (Extend Version)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ef028fa257ca",
-    station = station,
-    sound = "AMP_EF028FA257CAB5A2",
-    duration = 276,
-    artist = "Edward Maya ft. Alicia",
-    title = "Stereo Love (Vika Jigulina Vocal Mix) (Remix Pancadão (Jefferson))",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6e40dd29d69b",
-    station = station,
-    sound = "AMP_6E40DD29D69B8AE4",
-    duration = 322,
-    artist = "Edward Maya ft. Vika Jiguliana",
-    title = "Estereo Love",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_e231980e797a",
     station = station,
     sound = "AMP_E231980E797A46C1",
     duration = 170,
     artist = "Edward Maya Vika Jiqulina",
     title = "Stereo Love",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f5e9b0f94589",
-    station = station,
-    sound = "AMP_F5E9B0F94589D6EA",
-    duration = 319,
-    artist = "Eiffel 65",
-    title = "Move Your Body DJs From Mars (Club Mix)",
 })
 
 ABRRadio.registerSong({
@@ -3136,24 +1390,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_ee71009a2c5f",
-    station = station,
-    sound = "AMP_EE71009A2C5FE637",
-    duration = 299,
-    artist = "Eliza G",
-    title = "Summer Lie 2009 (Da Brozz Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6a204a99e710",
-    station = station,
-    sound = "AMP_6A204A99E710BFC5",
-    duration = 362,
-    artist = "Eliza G.",
-    title = "Summer Lie",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_fca56b59ce9b",
     station = station,
     sound = "AMP_FCA56B59CE9BF4BE",
@@ -3163,147 +1399,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_357098fdaa72",
-    station = station,
-    sound = "AMP_357098FDAA72EB0B",
-    duration = 361,
-    artist = "Eminem",
-    title = "8 Mile",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b6e5cd3a5885",
-    station = station,
-    sound = "AMP_B6E5CD3A58852580",
-    duration = 293,
-    artist = "Eminem",
-    title = "Almost Famous (Alt 2)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c11603384252",
-    station = station,
-    sound = "AMP_C116033842528F2E",
-    duration = 293,
-    artist = "Eminem",
-    title = "Almost Famous",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ba84ab7fc32e",
-    station = station,
-    sound = "AMP_BA84AB7FC32E36AB",
-    duration = 320,
-    artist = "Eminem",
-    title = "Am",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8c55ffa7479c",
-    station = station,
-    sound = "AMP_8C55FFA7479C2A7E",
-    duration = 393,
-    artist = "Eminem",
-    title = "Beautiful",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_21da624700dc",
-    station = station,
-    sound = "AMP_21DA624700DC17B2",
-    duration = 252,
-    artist = "Eminem",
-    title = "Business",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4be34724d06a",
-    station = station,
-    sound = "AMP_4BE34724D06AAE3E",
-    duration = 280,
-    artist = "Eminem",
-    title = "Cinderella Man",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_19afb5a5f787",
-    station = station,
-    sound = "AMP_19AFB5A5F7877938",
-    duration = 301,
-    artist = "Eminem",
-    title = "Cleanin out my closet",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ae86ec53818b",
-    station = station,
-    sound = "AMP_AE86EC53818B3758",
-    duration = 304,
-    artist = "Eminem",
-    title = "Cold Wind Blows",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fef3a9b2d03b",
-    station = station,
-    sound = "AMP_FEF3A9B2D03B1EBE",
-    duration = 278,
-    artist = "Eminem",
-    title = "Crack a bottle",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_6754d394c4da",
     station = station,
     sound = "AMP_6754D394C4DA537A",
     duration = 240,
     artist = "Eminem",
     title = "Crazy in Love",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dc3745ad94c5",
-    station = station,
-    sound = "AMP_DC3745AD94C5CE68",
-    duration = 30,
-    artist = "Eminem",
-    title = "Curtains Up",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3ce232394b42",
-    station = station,
-    sound = "AMP_3CE232394B424F6B",
-    duration = 294,
-    artist = "Eminem",
-    title = "Elevator Relapse Refill (mp3.pm)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_714e7013e241",
-    station = station,
-    sound = "AMP_714E7013E2419A8F",
-    duration = 320,
-    artist = "Eminem",
-    title = "eminem-3 am",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_721ae1067eff",
-    station = station,
-    sound = "AMP_721AE1067EFF9038",
-    duration = 299,
-    artist = "Eminem",
-    title = "Going Through Changes (Prod. By D",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e80247f1c353",
-    station = station,
-    sound = "AMP_E80247F1C3539003",
-    duration = 321,
-    artist = "Eminem",
-    title = "Hailie's Song",
 })
 
 ABRRadio.registerSong({
@@ -3325,111 +1426,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_e660b63f8c7b",
-    station = station,
-    sound = "AMP_E660B63F8C7BC5F5",
-    duration = 297,
-    artist = "eminem",
-    title = "like toy soliders (2) 352",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1aafcea06bad",
-    station = station,
-    sound = "AMP_1AAFCEA06BAD12F4",
-    duration = 297,
-    artist = "Eminem",
-    title = "Like Toy Soliders",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d7d94e9ed2ba",
-    station = station,
-    sound = "AMP_D7D94E9ED2BA5171",
-    duration = 321,
-    artist = "Eminem",
-    title = "Lose Yourself",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d01aa7ec2e0b",
-    station = station,
-    sound = "AMP_D01AA7EC2E0B8ECF",
-    duration = 264,
-    artist = "Eminem",
-    title = "Love The Way You Lie (Prod. By Al",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f0882b89e19c",
-    station = station,
-    sound = "AMP_F0882B89E19C140C",
-    duration = 264,
-    artist = "Eminem",
-    title = "Love the Way You Lie",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6da8237eb797",
-    station = station,
-    sound = "AMP_6DA8237EB7972C52",
-    duration = 314,
-    artist = "Eminem",
-    title = "Medicine Ball",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c011b7701227",
-    station = station,
-    sound = "AMP_C011B77012276503",
-    duration = 251,
-    artist = "Eminem",
-    title = "Mockingbird",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_cd5306b80542",
     station = station,
     sound = "AMP_CD5306B805421FEE",
     duration = 270,
     artist = "Eminem",
     title = "Must Be ganja",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e36e8b76f034",
-    station = station,
-    sound = "AMP_E36E8B76F0345A2D",
-    duration = 321,
-    artist = "Eminem",
-    title = "My Darling (Relapse)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e2a238c0a52d",
-    station = station,
-    sound = "AMP_E2A238C0A52DB408",
-    duration = 269,
-    artist = "eminem",
-    title = "my name is",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f45100f6668d",
-    station = station,
-    sound = "AMP_F45100F6668D6514",
-    duration = 300,
-    artist = "Eminem",
-    title = "No Love (Prod. By Just Blaze)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7fdacc89e543",
-    station = station,
-    sound = "AMP_7FDACC89E5436B15",
-    duration = 249,
-    artist = "Eminem",
-    title = "Not Afraid (Prod. by Boi-1da)",
 })
 
 ABRRadio.registerSong({
@@ -3451,33 +1453,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_86486b921ad4",
-    station = station,
-    sound = "AMP_86486B921AD435B5",
-    duration = 364,
-    artist = "Eminem",
-    title = "Rap God",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4f6a8d741d65",
-    station = station,
-    sound = "AMP_4F6A8D741D65B681",
-    duration = 273,
-    artist = "Eminem",
-    title = "Say Goodbye Hollywood",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_76ea3a517b73",
-    station = station,
-    sound = "AMP_76EA3A517B7380F7",
-    duration = 276,
-    artist = "Eminem",
-    title = "Seduction (Prod. By DJ Kahlil)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_135f879adad5",
     station = station,
     sound = "AMP_135F879ADAD50B03",
@@ -3487,102 +1462,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_73874db70ae2",
-    station = station,
-    sound = "AMP_73874DB70AE2A07C",
-    duration = 340,
-    artist = "Eminem",
-    title = "Sing for the Moment",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5b930508dd4e",
-    station = station,
-    sound = "AMP_5B930508DD4E6AFF",
-    duration = 326,
-    artist = "Eminem",
-    title = "So Bad (Prod. by Dr. Dre)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_0e56627a77a6",
     station = station,
     sound = "AMP_0E56627A77A64CF2",
     duration = 227,
     artist = "Eminem",
     title = "Soldier",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_695df1617271",
-    station = station,
-    sound = "AMP_695DF1617271FB8A",
-    duration = 279,
-    artist = "Eminem",
-    title = "Space Bound",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8fc451cde701",
-    station = station,
-    sound = "AMP_8FC451CDE701DCB2",
-    duration = 324,
-    artist = "Eminem",
-    title = "Square Dance",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cea569bb79f8",
-    station = station,
-    sound = "AMP_CEA569BB79F8F8D3",
-    duration = 405,
-    artist = "Eminem",
-    title = "Stan",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_304bf459f975",
-    station = station,
-    sound = "AMP_304BF459F975874D",
-    duration = 351,
-    artist = "Eminem",
-    title = "Superman",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_46417bd5e9ec",
-    station = station,
-    sound = "AMP_46417BD5E9ECA850",
-    duration = 301,
-    artist = "Eminem",
-    title = "Talkin 2 Myself (Prod. By DJ Kahl",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3c8f361327fb",
-    station = station,
-    sound = "AMP_3C8F361327FB62A4",
-    duration = 405,
-    artist = "eminem",
-    title = "the marshall mathers lp - stan (ft dido)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0dc429b51e44",
-    station = station,
-    sound = "AMP_0DC429B51E444842",
-    duration = 392,
-    artist = "Eminem",
-    title = "The Real Slim Shady (DJ Ran Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_357d8d08f685",
-    station = station,
-    sound = "AMP_357D8D08F685EA41",
-    duration = 288,
-    artist = "eminem",
-    title = "the real slim shady",
 })
 
 ABRRadio.registerSong({
@@ -3613,111 +1498,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_3ff4721cb534",
-    station = station,
-    sound = "AMP_3FF4721CB534246E",
-    duration = 291,
-    artist = "Eminem",
-    title = "We Made You",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0694c6d34fbb",
-    station = station,
-    sound = "AMP_0694C6D34FBB0209",
-    duration = 283,
-    artist = "Eminem",
-    title = "when i'm gone (Alt 2)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1dba8983ef2a",
-    station = station,
-    sound = "AMP_1DBA8983EF2AA504",
-    duration = 283,
-    artist = "Eminem",
-    title = "When i'm gone",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b6d8583e7f13",
-    station = station,
-    sound = "AMP_B6D8583E7F131526",
-    duration = 269,
-    artist = "Eminem",
-    title = "When the Music Stops",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_64bf1660a906",
-    station = station,
-    sound = "AMP_64BF1660A906F293",
-    duration = 325,
-    artist = "Eminem",
-    title = "White America",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5257fea273fb",
-    station = station,
-    sound = "AMP_5257FEA273FBC4EC",
-    duration = 266,
-    artist = "Eminem",
-    title = "Wont Back Down (Prod. By DJ Kahli",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cbf33797a2b4",
-    station = station,
-    sound = "AMP_CBF33797A2B42210",
-    duration = 306,
-    artist = "Eminem",
-    title = "You're Never Over",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_caf280a71a8d",
-    station = station,
-    sound = "AMP_CAF280A71A8D823E",
-    duration = 265,
-    artist = "Eminem ft. 50 Cent, Cashis, Lloyd Banks",
-    title = "You Don't Know",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5c661a2f1670",
-    station = station,
-    sound = "AMP_5C661A2F1670BF7D",
-    duration = 312,
-    artist = "eminem ft. dr dre & 50 cent",
-    title = "one last time",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_a2c575075703",
     station = station,
     sound = "AMP_A2C5750757031B73",
     duration = 208,
     artist = "Eminem ft. Ludacris & Timbaland",
     title = "Apologize",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_defe623698a5",
-    station = station,
-    sound = "AMP_DEFE623698A50F2F",
-    duration = 310,
-    artist = "Eminem ft. Rihanna",
-    title = "Love The Way You Lie DJ Solovey (remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_675702cf71bc",
-    station = station,
-    sound = "AMP_675702CF71BC10D7",
-    duration = 338,
-    artist = "Eminem, Dmx, Xzibit, Ja rule, Tu pac",
-    title = "Bitch please",
 })
 
 ABRRadio.registerSong({
@@ -3739,30 +1525,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_82e6ab6f5ba1",
-    station = station,
-    sound = "AMP_82E6AB6F5BA19601",
-    duration = 339,
-    artist = "Erasure",
-    title = "Oh L'amour (LMC Extended Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_adfcf75d9dab",
     station = station,
     sound = "AMP_ADFCF75D9DAB711B",
     duration = 255,
     artist = "Eric Johnson",
     title = "Cliffs of Dover (Studio Version)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d78308bd8cbd",
-    station = station,
-    sound = "AMP_D78308BD8CBDEE55",
-    duration = 380,
-    artist = "Eric Prydz",
-    title = "Call On Me (Dj DLG & Dave Armstrong & Redroche Remix)",
 })
 
 ABRRadio.registerSong({
@@ -3781,24 +1549,6 @@ ABRRadio.registerSong({
     duration = 195,
     artist = "Erika",
     title = "I Don't Know (Dj Kadoo extended mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c42b07273c05",
-    station = station,
-    sound = "AMP_C42B07273C051ACA",
-    duration = 267,
-    artist = "Escape The Fate",
-    title = "This War Is Ours (The Guillotine Part II)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b6bfa897e2d3",
-    station = station,
-    sound = "AMP_B6BFA897E2D32178",
-    duration = 357,
-    artist = "Escape The Fate",
-    title = "This War Is Ours",
 })
 
 ABRRadio.registerSong({
@@ -3856,48 +1606,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_973cc349f0a8",
-    station = station,
-    sound = "AMP_973CC349F0A8D125",
-    duration = 287,
-    artist = "Everywhere (Vocal Elektro Del Sol Club Mix)",
-    title = "Master Blaster",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_19d0a8858000",
-    station = station,
-    sound = "AMP_19D0A88580005963",
-    duration = 339,
-    artist = "Example",
-    title = "Changed The Way You Kissed Me (Dj Amor Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_85b6844d07ad",
-    station = station,
-    sound = "AMP_85B6844D07AD4C80",
-    duration = 331,
-    artist = "Example",
-    title = "Stay Awake (Alvin Risk Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_57a6bb0d42e7",
     station = station,
     sound = "AMP_57A6BB0D42E76435",
     duration = 202,
     artist = "Excision & Downlink",
     title = "Existence (VIP)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_10239bb0459c",
-    station = station,
-    sound = "AMP_10239BB0459C7454",
-    duration = 257,
-    artist = "Extras",
-    title = "Bad Blood",
 })
 
 ABRRadio.registerSong({
@@ -3919,51 +1633,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_398509da62f0",
-    station = station,
-    sound = "AMP_398509DA62F00F13",
-    duration = 343,
-    artist = "Extras",
-    title = "This War Is Mine (Clown Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9d0ebfb5fb86",
-    station = station,
-    sound = "AMP_9D0EBFB5FB86024A",
-    duration = 279,
-    artist = "F.O.O.L",
-    title = "Reborn The Boomzers (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_87aac4ab8a1c",
-    station = station,
-    sound = "AMP_87AAC4AB8A1CF298",
-    duration = 259,
-    artist = "Far East Movement ft. The Cataracs Dev",
-    title = "Like a G6 (Alvaro Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9f3b43f6d4c0",
-    station = station,
-    sound = "AMP_9F3B43F6D4C0C511",
-    duration = 408,
-    artist = "Fast Foot",
-    title = "Conan The Barbarian (Soundtrack Electro ReWork 2010)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_886310ef9cd1",
-    station = station,
-    sound = "AMP_886310EF9CD164D2",
-    duration = 435,
-    artist = "Fast Foot",
-    title = "Party-X Speaker Killer 9 (Original Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_55ee04fcc1a4",
     station = station,
     sound = "AMP_55EE04FCC1A45777",
@@ -3979,33 +1648,6 @@ ABRRadio.registerSong({
     duration = 234,
     artist = "Feed Me ft. Hadouken",
     title = "Trapdoor (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cc8f2b81dc2b",
-    station = station,
-    sound = "AMP_CC8F2B81DC2B1FDA",
-    duration = 293,
-    artist = "FeelDii & Daan'D",
-    title = "Mamy Blue (Club Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4c441d130b10",
-    station = station,
-    sound = "AMP_4C441D130B109FEE",
-    duration = 3104,
-    artist = "Felguk",
-    title = "Jack This Mixtape",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5a4c70705458",
-    station = station,
-    sound = "AMP_5A4C707054589090",
-    duration = 404,
-    artist = "Felguk",
-    title = "Side By Side (Original Mix)",
 })
 
 ABRRadio.registerSong({
@@ -4027,15 +1669,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_fe9909a2b4b6",
-    station = station,
-    sound = "AMP_FE9909A2B4B6602C",
-    duration = 305,
-    artist = "Finger Kadel",
-    title = "So Sehn Sieger Aus Scha La La La La Bigroom Mix",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_9dc2df64809b",
     station = station,
     sound = "AMP_9DC2DF64809B0BC6",
@@ -4051,15 +1684,6 @@ ABRRadio.registerSong({
     duration = 233,
     artist = "Flo Rida ft. David Guetta",
     title = "Club Can`T Handle Me",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f2ebaad29615",
-    station = station,
-    sound = "AMP_F2EBAAD29615BFBC",
-    duration = 372,
-    artist = "Flo Rida ft. David Guetta",
-    title = "Club Cant Handle Me Felguk (Remix)",
 })
 
 ABRRadio.registerSong({
@@ -4090,15 +1714,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_50f7705b824c",
-    station = station,
-    sound = "AMP_50F7705B824C87C0",
-    duration = 293,
-    artist = "Fukkk Offf",
-    title = "Brain Rock (Cyberpunkers Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_599d33ea12e1",
     station = station,
     sound = "AMP_599D33EA12E13329",
@@ -4108,30 +1723,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9f6f46e496dd",
-    station = station,
-    sound = "AMP_9F6F46E496DD8472",
-    duration = 285,
-    artist = "Gantz",
-    title = "OP Super Shooter",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_25917d06754c",
     station = station,
     sound = "AMP_25917D06754C9976",
     duration = 209,
     artist = "Gasparian ft. Ben Norris",
     title = "I Like The Way",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c18d08ea86f5",
-    station = station,
-    sound = "AMP_C18D08EA86F53923",
-    duration = 398,
-    artist = "GeRich and Mrak Koba ft. Elvira Solovey",
-    title = "In My Dream (Eddie Mono Remix)",
 })
 
 ABRRadio.registerSong({
@@ -4153,66 +1750,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_21b9053a6e5e",
-    station = station,
-    sound = "AMP_21B9053A6E5E1CFA",
-    duration = 370,
-    artist = "Gigi D'Agostino",
-    title = "I'll Fly With You (Dirty Bangerz Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ab645c3cee0d",
-    station = station,
-    sound = "AMP_AB645C3CEE0DA500",
-    duration = 335,
-    artist = "Gigi D'Agostino",
-    title = "I'll Fly With You (Fanatick Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c2cc4bffe80f",
-    station = station,
-    sound = "AMP_C2CC4BFFE80FD34F",
-    duration = 314,
-    artist = "Gigi D'Agostino",
-    title = "I'll fly with you (Lámour Toujours Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_c7d6d66bf148",
     station = station,
     sound = "AMP_C7D6D66BF1480CF8",
     duration = 176,
     artist = "Gigi D'agostino",
     title = "The Riddle (Prezioso 2009 Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0fb8366b416a",
-    station = station,
-    sound = "AMP_0FB8366B416AE144",
-    duration = 273,
-    artist = "Gina Lisa",
-    title = "Alles Klar Extended Version",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9239a28e94cb",
-    station = station,
-    sound = "AMP_9239A28E94CB522C",
-    duration = 311,
-    artist = "Giuseppe D ft. Applebeatz",
-    title = "Without you (So Sexy Alex Johnson Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_62710161e502",
-    station = station,
-    sound = "AMP_62710161E5021519",
-    duration = 329,
-    artist = "Gloria gainor",
-    title = "it's raining men",
 })
 
 ABRRadio.registerSong({
@@ -4225,39 +1768,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_4b050e012233",
-    station = station,
-    sound = "AMP_4B050E0122332CAB",
-    duration = 257,
-    artist = "Gotye ft. Tommy Trash",
-    title = "Some Cascade That I Used To Know (Mikael Weermets Bootleg)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dfebb86ed3cd",
-    station = station,
-    sound = "AMP_DFEBB86ED3CD160B",
-    duration = 373,
-    artist = "Green Day",
-    title = "Boulevard Of Broken Dreams (DJ Solovey Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_f47ac66541d2",
     station = station,
     sound = "AMP_F47AC66541D29955",
     duration = 177,
     artist = "Greenday",
     title = "American Idiot",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2aad483b149e",
-    station = station,
-    sound = "AMP_2AAD483B149EC90C",
-    duration = 310,
-    artist = "Guerilla Speakers and The Bobby 6 Killers ft. Speak",
-    title = "Tell Yo Momma (Stream Dance project)",
 })
 
 ABRRadio.registerSong({
@@ -4297,42 +1813,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_d8c6e416d3d1",
-    station = station,
-    sound = "AMP_D8C6E416D3D168E9",
-    duration = 279,
-    artist = "Guru Josh Project",
-    title = "Infinity (Coss Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5d2a8335caf1",
-    station = station,
-    sound = "AMP_5D2A8335CAF198C9",
-    duration = 365,
-    artist = "Guru Josh Project",
-    title = "Infinity (Dj Tynho Vs. Klaas Vocal Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a2d9680a977d",
-    station = station,
-    sound = "AMP_A2D9680A977DEDFC",
-    duration = 317,
-    artist = "Guru Josh Project",
-    title = "Infinity (Extended)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ed5165fedb94",
-    station = station,
-    sound = "AMP_ED5165FEDB94FB95",
-    duration = 315,
-    artist = "Guru Josh Project",
-    title = "Infinity (Klaas Vocal Remix Edit)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_2f73758ced1a",
     station = station,
     sound = "AMP_2F73758CED1A70AF",
@@ -4348,15 +1828,6 @@ ABRRadio.registerSong({
     duration = 245,
     artist = "Guru Josh Project",
     title = "This Is The Night (Radio Edit)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_338965ab0177",
-    station = station,
-    sound = "AMP_338965AB0177B5BB",
-    duration = 378,
-    artist = "Gustavo assis",
-    title = "move on",
 })
 
 ABRRadio.registerSong({
@@ -4378,57 +1849,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_7d7b288d022e",
-    station = station,
-    sound = "AMP_7D7B288D022E6B24",
-    duration = 321,
-    artist = "Happening",
-    title = "Smells Like Teen Spirit",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a76747fe7680",
-    station = station,
-    sound = "AMP_A76747FE76808F18",
-    duration = 352,
-    artist = "Hardrox",
-    title = "Feel The Hardrock (Club Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1f3207f0d0a9",
-    station = station,
-    sound = "AMP_1F3207F0D0A94D92",
-    duration = 380,
-    artist = "Hardwell ft. Mitch Crown",
-    title = "Call Me A Spaceman (Extended Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_731da385a78a",
     station = station,
     sound = "AMP_731DA385A78A6370",
     duration = 184,
     artist = "Havana Delirio",
     title = "Carnavalera",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d3d5c93c0b26",
-    station = station,
-    sound = "AMP_D3D5C93C0B269A39",
-    duration = 258,
-    artist = "Headhunterz & Wildstylez",
-    title = "It's A Sine",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3b5e9f7a5c7c",
-    station = station,
-    sound = "AMP_3B5E9F7A5C7C3055",
-    duration = 409,
-    artist = "Headhunterz",
-    title = "D-Tuned",
 })
 
 ABRRadio.registerSong({
@@ -4441,75 +1867,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c335c251987f",
-    station = station,
-    sound = "AMP_C335C251987F3759",
-    duration = 330,
-    artist = "Headhunterz",
-    title = "End Of My Existence",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ac05a9bc2380",
-    station = station,
-    sound = "AMP_AC05A9BC23806582",
-    duration = 357,
-    artist = "Headhunterz",
-    title = "Just Say My Name",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_b4e907ef2794",
     station = station,
     sound = "AMP_B4E907EF2794E19F",
     duration = 234,
     artist = "Headhunterz",
     title = "Left Some Answerz",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_66ac0e5bdf67",
-    station = station,
-    sound = "AMP_66AC0E5BDF6747F7",
-    duration = 325,
-    artist = "Headhunterz",
-    title = "Raiders Of The Sun",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fe37032d5559",
-    station = station,
-    sound = "AMP_FE37032D55596016",
-    duration = 355,
-    artist = "Headhunterz",
-    title = "Rock Civilization",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_77d151805b4e",
-    station = station,
-    sound = "AMP_77D151805B4E4F43",
-    duration = 347,
-    artist = "Headhunterz",
-    title = "Subsonic",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8ebf49412e24",
-    station = station,
-    sound = "AMP_8EBF49412E24467B",
-    duration = 295,
-    artist = "Headhunterz",
-    title = "The Lost Soul",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_63c7ada78108",
-    station = station,
-    sound = "AMP_63C7ADA781085FBC",
-    duration = 343,
-    artist = "Headhunterz",
-    title = "The Sacrifice",
 })
 
 ABRRadio.registerSong({
@@ -4528,42 +1891,6 @@ ABRRadio.registerSong({
     duration = 245,
     artist = "Headhunterz ft. abject",
     title = "End of my existence",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1bc239227f09",
-    station = station,
-    sound = "AMP_1BC239227F09D0D4",
-    duration = 408,
-    artist = "Headhunterz ft. abject",
-    title = "Scantraxx Rootz",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d97a3253a1cb",
-    station = station,
-    sound = "AMP_D97A3253A1CBC596",
-    duration = 398,
-    artist = "Heiko Maiko",
-    title = "Wer Ist Sie Porter Robinson",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_246215287698",
-    station = station,
-    sound = "AMP_246215287698CD7B",
-    duration = 355,
-    artist = "Hi Profile",
-    title = "Violin 2027 (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_11f55b1336d3",
-    station = station,
-    sound = "AMP_11F55B1336D3FDC8",
-    duration = 266,
-    artist = "Hollywood Undead",
-    title = "01 - Undead",
 })
 
 ABRRadio.registerSong({
@@ -4612,15 +1939,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_84e079e45403",
-    station = station,
-    sound = "AMP_84E079E454030A1E",
-    duration = 392,
-    artist = "House Boulevard",
-    title = "Everybody's Grooving (Xcalibur XTD Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_e608144fd974",
     station = station,
     sound = "AMP_E608144FD97464AF",
@@ -4648,57 +1966,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_de9ddfdb4743",
-    station = station,
-    sound = "AMP_DE9DDFDB474368AC",
-    duration = 254,
-    artist = "Hyper Crush",
-    title = "AYO (Hardway Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dde15ae1392b",
-    station = station,
-    sound = "AMP_DDE15AE1392B96D6",
-    duration = 325,
-    artist = "Ian Carey",
-    title = "Keep On Rising (Dj Mushon Electro Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6d56be42e972",
-    station = station,
-    sound = "AMP_6D56BE42E972CF2F",
-    duration = 325,
-    artist = "Ian Carey ft. Michelle Shellers",
-    title = "Keep on Rising",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a574ec099660",
-    station = station,
-    sound = "AMP_A574EC0996601865",
-    duration = 317,
-    artist = "Ian Carey Project",
-    title = "Get Shaky",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_cc3e40254593",
     station = station,
     sound = "AMP_CC3E40254593C277",
     duration = 216,
     artist = "Ian Van Dahl",
     title = "Close My Eyes",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ebce84ad7a93",
-    station = station,
-    sound = "AMP_EBCE84AD7A931EF1",
-    duration = 350,
-    artist = "IAN VAN DAHL",
-    title = "Reason (Extended Mix)",
 })
 
 ABRRadio.registerSong({
@@ -4711,39 +1984,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c964444ddb6c",
-    station = station,
-    sound = "AMP_C964444DDB6CC419",
-    duration = 386,
-    artist = "Ian Van Dahl",
-    title = "Will I (extended club mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dbc3c477dc7b",
-    station = station,
-    sound = "AMP_DBC3C477DC7B6BC7",
-    duration = 389,
-    artist = "Ika",
-    title = "Zeros In Love (Remakerz Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_82ee5886c71a",
     station = station,
     sound = "AMP_82EE5886C71AE5A8",
     duration = 214,
     artist = "In-Grid",
     title = "Tu Es Foutu",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ec64c2330d2c",
-    station = station,
-    sound = "AMP_EC64C2330D2C0477",
-    duration = 465,
-    artist = "infected mushroom",
-    title = "change the formality",
 })
 
 ABRRadio.registerSong({
@@ -4792,51 +2038,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_07e0facc40e3",
-    station = station,
-    sound = "AMP_07E0FACC40E390DD",
-    duration = 429,
-    artist = "Irene Cara",
-    title = "Irene Cara Flashdance (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b5afcc934103",
-    station = station,
-    sound = "AMP_B5AFCC934103074E",
-    duration = 308,
-    artist = "Isaac",
-    title = "Bring The Club Down (Orginal Mix) formp3life.ru",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3476b5eda372",
-    station = station,
-    sound = "AMP_3476B5EDA37272EC",
-    duration = 325,
-    artist = "iSQUARE",
-    title = "Hey Sexy Lady (Skrillex Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bbbe550a9dbc",
-    station = station,
-    sound = "AMP_BBBE550A9DBC8452",
-    duration = 303,
-    artist = "ItaloBrothers",
-    title = "So Small (Electro Banger Club Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6a31c5b456b0",
-    station = station,
-    sound = "AMP_6A31C5B456B01CF5",
-    duration = 334,
-    artist = "Jakarta",
-    title = "Kiss me (Mondo Club Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_757a3cb53f12",
     station = station,
     sound = "AMP_757A3CB53F127091",
@@ -4855,30 +2056,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b7f2b67e3c61",
-    station = station,
-    sound = "AMP_B7F2B67E3C613EE7",
-    duration = 335,
-    artist = "Jan Wayne ft. Raindropz",
-    title = "Numb",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_7469887edc1e",
     station = station,
     sound = "AMP_7469887EDC1E2492",
     duration = 175,
     artist = "Janis Joplin",
     title = "I love rock and roll",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ae445579448b",
-    station = station,
-    sound = "AMP_AE445579448B99D1",
-    duration = 306,
-    artist = "Jarule ft. ashantie & kelly",
-    title = "wonderfull",
 })
 
 ABRRadio.registerSong({
@@ -4891,66 +2074,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_8ba50024b62f",
-    station = station,
-    sound = "AMP_8BA50024B62FCEB2",
-    duration = 331,
-    artist = "Jason Parker ft. Jemini",
-    title = "Shine (David's Song) (Dirty Alcorz Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_83a8f896efe7",
-    station = station,
-    sound = "AMP_83A8F896EFE73C57",
-    duration = 360,
-    artist = "Jasper Forks",
-    title = "River Flows In You (Klaas Radio Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_152c51ee5615",
-    station = station,
-    sound = "AMP_152C51EE5615C341",
-    duration = 350,
-    artist = "Jasper Forks .vs. DJ Vengerov ft. DJ Fisun",
-    title = "Ya Veryu Tebe DJ Solovey (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6408211f80c8",
-    station = station,
-    sound = "AMP_6408211F80C8800D",
-    duration = 324,
-    artist = "Jay Sean",
-    title = "Ride It (Dj XM & Den Electro Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ffa7c93cccda",
-    station = station,
-    sound = "AMP_FFA7C93CCCDAA845",
-    duration = 297,
-    artist = "jay sean",
-    title = "Tonight (Fast Foot remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_5efcb5767c16",
     station = station,
     sound = "AMP_5EFCB5767C162A54",
     duration = 212,
     artist = "Jay-z ft. linkin park",
     title = "Jigga what faint",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4a60ede07616",
-    station = station,
-    sound = "AMP_4A60EDE076169710",
-    duration = 296,
-    artist = "jay-z ft. linkin Park",
-    title = "Points of authority 99 problems",
 })
 
 ABRRadio.registerSong({
@@ -4972,75 +2101,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_6a7e860eee21",
-    station = station,
-    sound = "AMP_6A7E860EEE217D71",
-    duration = 308,
-    artist = "Jessie J ft. David Guetta",
-    title = "Laserlight (Daddy's Groove Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_6e9a41d8bf26",
     station = station,
     sound = "AMP_6E9A41D8BF265335",
     duration = 170,
     artist = "John Travolta & Olivia Newton-John",
     title = "You're The One That I Want",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4a7acd4ec14e",
-    station = station,
-    sound = "AMP_4A7ACD4EC14E769D",
-    duration = 422,
-    artist = "Johnny Cash ft. Laurent Wolf",
-    title = "Walk the Line (edt Dj Jorge 2)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d327dba7e0f7",
-    station = station,
-    sound = "AMP_D327DBA7E0F726ED",
-    duration = 353,
-    artist = "Jonatha Barbieri Dj",
-    title = "Together In Love Dj Fernando Lopez (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_03b164992d9f",
-    station = station,
-    sound = "AMP_03B164992D9F77EB",
-    duration = 392,
-    artist = "Jonathan Peters",
-    title = "Music",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d326e58da273",
-    station = station,
-    sound = "AMP_D326E58DA2737774",
-    duration = 420,
-    artist = "Jus Jack & Oza",
-    title = "The Mess (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_05e43936c9bc",
-    station = station,
-    sound = "AMP_05E43936C9BC950C",
-    duration = 335,
-    artist = "Kasino",
-    title = "Can´t Get Over You",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_268902a53fbc",
-    station = station,
-    sound = "AMP_268902A53FBC1CC7",
-    duration = 325,
-    artist = "Kaskade",
-    title = "Room For Happiness feat. Skylar Grey (Dirtie Clouds Bootleg)",
 })
 
 ABRRadio.registerSong({
@@ -5062,39 +2128,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_4a2ecba4b47e",
-    station = station,
-    sound = "AMP_4A2ECBA4B47EA47B",
-    duration = 349,
-    artist = "Kate Perry",
-    title = "The One That Got Away (R3hab Extended Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_5936dcdef9ea",
     station = station,
     sound = "AMP_5936DCDEF9EA4CC3",
     duration = 209,
     artist = "Kate Ryan",
     title = "Voyage Voyage",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cd883e6a47a2",
-    station = station,
-    sound = "AMP_CD883E6A47A2634B",
-    duration = 284,
-    artist = "Kato",
-    title = "Turn The Lights Off (Paramond Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6c9531888c41",
-    station = station,
-    sound = "AMP_6C9531888C41985A",
-    duration = 365,
-    artist = "Katy Perry",
-    title = "E.T (Tiziano Deiana Bootleg)",
 })
 
 ABRRadio.registerSong({
@@ -5116,30 +2155,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_a7010aae6afb",
-    station = station,
-    sound = "AMP_A7010AAE6AFBBAA8",
-    duration = 342,
-    artist = "Kelly Clarkson",
-    title = "My Life Would Suck Without You (DJ Solovey electro remix) (Radio edit)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_16129cd21d87",
     station = station,
     sound = "AMP_16129CD21D878209",
     duration = 215,
     artist = "Kesha",
     title = "Take It Off",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d6c6ce4818ae",
-    station = station,
-    sound = "AMP_D6C6CE4818AE024E",
-    duration = 342,
-    artist = "Kesha",
-    title = "Tic Toc (Emen Remix)",
 })
 
 ABRRadio.registerSong({
@@ -5152,24 +2173,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_d8547b4d1e3d",
-    station = station,
-    sound = "AMP_D8547B4D1E3DC770",
-    duration = 442,
-    artist = "Kevin Instinct",
-    title = "In Your Arms Remakerz (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_417724f87c18",
-    station = station,
-    sound = "AMP_417724F87C186DB8",
-    duration = 284,
-    artist = "Kevin Lien",
-    title = "Wedding Dress (Rising Star Dubstep Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_9e976fb9ea35",
     station = station,
     sound = "AMP_9E976FB9EA35458D",
@@ -5179,66 +2182,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_548b02753e95",
-    station = station,
-    sound = "AMP_548B02753E957FB4",
-    duration = 293,
-    artist = "Kings Of The City",
-    title = "Make Me Worse (Muzzy Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_fced495a58ca",
     station = station,
     sound = "AMP_FCED495A58CAFBBD",
     duration = 223,
     artist = "Klaas",
     title = "Better Days (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_476b80324adb",
-    station = station,
-    sound = "AMP_476B80324ADBB1C6",
-    duration = 343,
-    artist = "Klaas",
-    title = "The Way (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b3efab9f6528",
-    station = station,
-    sound = "AMP_B3EFAB9F6528D98A",
-    duration = 252,
-    artist = "Klaas ft. Guru Josh Project",
-    title = "How Does It Feel Infinity",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_33376d80008c",
-    station = station,
-    sound = "AMP_33376D80008CCA39",
-    duration = 288,
-    artist = "Knife Party",
-    title = "Internet Friends (Poisound Remix Refix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1133d09efcbe",
-    station = station,
-    sound = "AMP_1133D09EFCBE7B76",
-    duration = 299,
-    artist = "Knife Party ft. Skrillex",
-    title = "Zoology",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9f0e84bcc13c",
-    station = station,
-    sound = "AMP_9F0E84BCC13C582E",
-    duration = 290,
-    artist = "korn ft. Marlyn manson",
-    title = "sleepy hollow",
 })
 
 ABRRadio.registerSong({
@@ -5260,15 +2209,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_af1802cd1734",
-    station = station,
-    sound = "AMP_AF1802CD1734AEA1",
-    duration = 267,
-    artist = "Kuase nada",
-    title = "De borest",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_4686b91b1ab9",
     station = station,
     sound = "AMP_4686B91B1AB9D0D4",
@@ -5287,84 +2227,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_82fd0c23502d",
-    station = station,
-    sound = "AMP_82FD0C23502DF8B1",
-    duration = 312,
-    artist = "La Roux",
-    title = "In For The Kill (Skrillex Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_285e8eb02c6d",
-    station = station,
-    sound = "AMP_285E8EB02C6D5C17",
-    duration = 550,
-    artist = "Labirinto Live",
-    title = "Lab in the Box FREE DOWNLOAD",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_97913e68d878",
-    station = station,
-    sound = "AMP_97913E68D87821B5",
-    duration = 390,
-    artist = "Labrinth ft. Tinie Tempah",
-    title = "Earthquake (Noisia Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_56aa17fb97c7",
-    station = station,
-    sound = "AMP_56AA17FB97C7712D",
-    duration = 246,
-    artist = "Lady Gaga",
-    title = "Alejandro (Tommy Love Jump Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fc51fc4d198b",
-    station = station,
-    sound = "AMP_FC51FC4D198B8564",
-    duration = 309,
-    artist = "Lady Gaga",
-    title = "Bad Romance (DJSaar Electro Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7632820057f6",
-    station = station,
-    sound = "AMP_7632820057F61EB5",
-    duration = 321,
-    artist = "Lady GaGa",
-    title = "Just Dance (Techno Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_df35937df71f",
-    station = station,
-    sound = "AMP_DF35937DF71F6AD9",
-    duration = 368,
-    artist = "Lady GaGa",
-    title = "Lady Gaga Bad Romance (Revenge Remix) (Dj Dark Intensity)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_95d722c9f382",
     station = station,
     sound = "AMP_95D722C9F382C66F",
     duration = 247,
     artist = "Lady Gaga",
     title = "Paparazzi (Moto Blanco Radio Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a8f965481f77",
-    station = station,
-    sound = "AMP_A8F965481F77E3A2",
-    duration = 320,
-    artist = "Lady GaGa",
-    title = "Poker Face (Alan Runner Electro Remix)",
 })
 
 ABRRadio.registerSong({
@@ -5422,39 +2290,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_7d7407d49074",
-    station = station,
-    sound = "AMP_7D7407D490743B76",
-    duration = 286,
-    artist = "Lauren wolf",
-    title = "no stress (Dj GNR remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_466d4acc3252",
     station = station,
     sound = "AMP_466D4ACC3252534D",
     duration = 164,
     artist = "Lauren Wolf",
     title = "No Stress",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6a0cf2dacb7b",
-    station = station,
-    sound = "AMP_6A0CF2DACB7BD96F",
-    duration = 311,
-    artist = "Laurent Wolf ft. Andrew Roachford",
-    title = "Survive (Sebastien Benett Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_62f9d19d8181",
-    station = station,
-    sound = "AMP_62F9D19D8181B32C",
-    duration = 329,
-    artist = "Lazard ft. Muzzy G",
-    title = "I Wanna Grow Old With You (Bodybangers Remix)",
 })
 
 ABRRadio.registerSong({
@@ -5509,24 +2350,6 @@ ABRRadio.registerSong({
     duration = 286,
     artist = "Lil' wayne ft. Static Major",
     title = "Lolipop",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_354074f4f804",
-    station = station,
-    sound = "AMP_354074F4F804BC7B",
-    duration = 366,
-    artist = "Limp Bizkit",
-    title = "Behind Blue Eyes",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_711dd6dff98b",
-    station = station,
-    sound = "AMP_711DD6DFF98BF488",
-    duration = 373,
-    artist = "Limp Bizkit ft. Korn ft. Metallicaft. Eminem ft. Cypress Hill ft. Crazytown ft. Linkin Park",
-    title = "Rock (remix)",
 })
 
 ABRRadio.registerSong({
@@ -5701,15 +2524,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_1c5f4cae33d1",
-    station = station,
-    sound = "AMP_1C5F4CAE33D1D3D5",
-    duration = 269,
-    artist = "Linkin park",
-    title = "new divide",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_fc143be9965f",
     station = station,
     sound = "AMP_FC143BE9965FE307",
@@ -5827,48 +2641,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_81770a05d438",
-    station = station,
-    sound = "AMP_81770A05D4388479",
-    duration = 253,
-    artist = "Linkin Park",
-    title = "Withyou Chairman Hahn Ft. Aceyalone",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1d407868d497",
-    station = station,
-    sound = "AMP_1D407868D4971658",
-    duration = 264,
-    artist = "Linkin Park ft. Slipknot",
-    title = "Psychofain (DJ Yamato Hahn)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_3c29ca70f6da",
     station = station,
     sound = "AMP_3C29CA70F6DA310D",
     duration = 211,
     artist = "Little Boots",
     title = "Remedy (Wideboys Stadium Radio Edit)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fafcfc81284f",
-    station = station,
-    sound = "AMP_FAFCFC81284F8971",
-    duration = 356,
-    artist = "Lizard Nibulop",
-    title = "Billie Jean Misha Zam (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d5ff7051ad4e",
-    station = station,
-    sound = "AMP_D5FF7051AD4EBABA",
-    duration = 260,
-    artist = "LMFAO",
-    title = "Sexy And I Know It (Antisgamo Dubstep Remix)",
 })
 
 ABRRadio.registerSong({
@@ -5899,24 +2677,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_eff1d210bdc2",
-    station = station,
-    sound = "AMP_EFF1D210BDC2CCEB",
-    duration = 418,
-    artist = "Lucas Oliver",
-    title = "Glove Reed (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fb8acf3c8a29",
-    station = station,
-    sound = "AMP_FB8ACF3C8A29B5B9",
-    duration = 407,
-    artist = "Lynch & Aacher",
-    title = "Show Me The Light (Aboutblank & KLC Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_567d3dbefcad",
     station = station,
     sound = "AMP_567D3DBEFCAD6EB7",
@@ -5935,30 +2695,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_118669c53bbb",
-    station = station,
-    sound = "AMP_118669C53BBB738A",
-    duration = 395,
-    artist = "Major7",
-    title = "Sequence From Major7s Album OUT NOW",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_7e5bd8cedcfb",
     station = station,
     sound = "AMP_7E5BD8CEDCFB2E62",
     duration = 173,
     artist = "Major7 Reality Test",
     title = "Casa Blanca",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c09e4ca3ae39",
-    station = station,
-    sound = "AMP_C09E4CA3AE3982A1",
-    duration = 451,
-    artist = "Mandragora",
-    title = "make it bun den",
 })
 
 ABRRadio.registerSong({
@@ -5971,48 +2713,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_451ff0baa1d1",
-    station = station,
-    sound = "AMP_451FF0BAA1D198EF",
-    duration = 289,
-    artist = "Mandragora Devochka",
-    title = "Aladin (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f85cb911e986",
-    station = station,
-    sound = "AMP_F85CB911E986BF88",
-    duration = 479,
-    artist = "Mandragora x Groovaholik",
-    title = "Carousel",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f082e9ac60f3",
-    station = station,
-    sound = "AMP_F082E9AC60F3FE8A",
-    duration = 346,
-    artist = "Mandragora x Zanon",
-    title = "Salamandra",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_1ec9d1e79c88",
     station = station,
     sound = "AMP_1EC9D1E79C88E986",
     duration = 198,
     artist = "Marco Van Bassken",
     title = "Wire To Wire (Alex Davey Edit)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3260ac5d6f73",
-    station = station,
-    sound = "AMP_3260AC5D6F73C25A",
-    duration = 296,
-    artist = "Marilyn Manson",
-    title = "Sweet dreams",
 })
 
 ABRRadio.registerSong({
@@ -6043,57 +2749,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_461a5bb8a417",
-    station = station,
-    sound = "AMP_461A5BB8A4176F73",
-    duration = 348,
-    artist = "Marilyn Manson",
-    title = "This Is the New Shit (Krool Kickz Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_0b53df58069c",
     station = station,
     sound = "AMP_0B53DF58069CBF2A",
     duration = 250,
     artist = "Mark Instinct and Bare",
     title = "Shodan (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a61c0d11d907",
-    station = station,
-    sound = "AMP_A61C0D11D9078101",
-    duration = 273,
-    artist = "Maroon 5 ft. Christina Aguilera",
-    title = "Moves Like Jagger (Eos Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6a658f8afba0",
-    station = station,
-    sound = "AMP_6A658F8AFBA0AAA0",
-    duration = 365,
-    artist = "Martis Kaneem, Dimitry G., Bassive, StarrBright Steep Bass Project",
-    title = "Sehzinho (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_20ea64f97bd7",
-    station = station,
-    sound = "AMP_20EA64F97BD7B9E5",
-    duration = 278,
-    artist = "Masterplan",
-    title = "Sail On",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_89232f7487a3",
-    station = station,
-    sound = "AMP_89232F7487A3F62B",
-    duration = 344,
-    artist = "Matt Farell",
-    title = "Since You Been Gone Slayback Electro (Remix)",
 })
 
 ABRRadio.registerSong({
@@ -6106,42 +2767,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b7568547667c",
-    station = station,
-    sound = "AMP_B7568547667CAECF",
-    duration = 315,
-    artist = "Max Mafia",
-    title = "Suavemente (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d7c36c0719b6",
-    station = station,
-    sound = "AMP_D7C36C0719B60073",
-    duration = 345,
-    artist = "MC ELTIN",
-    title = "PAIS DA GANJA VIDEO CLIPE",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e781e56912af",
-    station = station,
-    sound = "AMP_E781E56912AF584C",
-    duration = 366,
-    artist = "Medina",
-    title = "You & I (Free Wolf Hard Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_20a23f4243cf",
-    station = station,
-    sound = "AMP_20A23F4243CFE03C",
-    duration = 264,
-    artist = "Merk & Kremont ft. Amersy",
-    title = "Charger (Original Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_38ed30207317",
     station = station,
     sound = "AMP_38ED30207317654A",
@@ -6151,48 +2776,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_75c3673b901b",
-    station = station,
-    sound = "AMP_75C3673B901BCD4D",
-    duration = 284,
-    artist = "Michael Jackson",
-    title = "They Dont Care About Us Mikkas Vs. Greysound (Bootleg Rework Mix 2011)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ddaa0359097a",
-    station = station,
-    sound = "AMP_DDAA0359097AA178",
-    duration = 429,
-    artist = "Michael jackson ft. Olodum",
-    title = "They don't care about us",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_456dc94deac9",
     station = station,
     sound = "AMP_456DC94DEAC9E156",
     duration = 186,
     artist = "Michael Mind Project",
     title = "How Does It Feel (Radio Edit)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8d2057b2c598",
-    station = station,
-    sound = "AMP_8D2057B2C598A986",
-    duration = 373,
-    artist = "Moby",
-    title = "Disco Lies (Dj Ronildo)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_48f320e0f9ae",
-    station = station,
-    sound = "AMP_48F320E0F9AEE954",
-    duration = 407,
-    artist = "Moby",
-    title = "I Love To Move In Here",
 })
 
 ABRRadio.registerSong({
@@ -6214,30 +2803,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_eab4a91f39a8",
-    station = station,
-    sound = "AMP_EAB4A91F39A87885",
-    duration = 365,
-    artist = "MondoTek",
-    title = "Alive (Electro mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_a10c9bb5e868",
     station = station,
     sound = "AMP_A10C9BB5E8681832",
     duration = 193,
     artist = "Mondotek",
     title = "D-Generation (2)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ac8b56e2874a",
-    station = station,
-    sound = "AMP_AC8B56E2874A6A88",
-    duration = 325,
-    artist = "Mondotek",
-    title = "D-Generation (Eddie Mono Remix)",
 })
 
 ABRRadio.registerSong({
@@ -6259,33 +2830,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_bb16d65f26d4",
-    station = station,
-    sound = "AMP_BB16D65F26D45F5D",
-    duration = 337,
-    artist = "Moony",
-    title = "I don't know why (Viale & Dj Ross remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6f4655a87a1e",
-    station = station,
-    sound = "AMP_6F4655A87A1E22DF",
-    duration = 275,
-    artist = "Muse",
-    title = "Knights of Cydonia (Nostalgia Dubstep Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_41b3e02f290f",
-    station = station,
-    sound = "AMP_41B3E02F290F0AE9",
-    duration = 367,
-    artist = "Muse",
-    title = "Knights Of Cydonia",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_2a86d5dfe110",
     station = station,
     sound = "AMP_2A86D5DFE110B186",
@@ -6301,33 +2845,6 @@ ABRRadio.registerSong({
     duration = 191,
     artist = "My Chemical Romance",
     title = "Desolation row",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7b00a0452650",
-    station = station,
-    sound = "AMP_7B00A04526502359",
-    duration = 339,
-    artist = "Músicas 2014",
-    title = "A7x Desecrathrough reverance",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_315b9f974b54",
-    station = station,
-    sound = "AMP_315B9F974B540E00",
-    duration = 264,
-    artist = "Músicas 2014",
-    title = "Alive (MitiS Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cb8d87723eee",
-    station = station,
-    sound = "AMP_CB8D87723EEE5931",
-    duration = 398,
-    artist = "Músicas 2014",
-    title = "Bustah (Original Mix)",
 })
 
 ABRRadio.registerSong({
@@ -6349,48 +2866,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_22ca639c151e",
-    station = station,
-    sound = "AMP_22CA639C151EC0DB",
-    duration = 406,
-    artist = "Músicas 2014",
-    title = "Playground (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5d399e2d7a98",
-    station = station,
-    sound = "AMP_5D399E2D7A986D3E",
-    duration = 342,
-    artist = "Músicas 2014",
-    title = "Sending My love (Afrojack edit)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_c5cd8036b3f8",
     station = station,
     sound = "AMP_C5CD8036B3F876D4",
     duration = 172,
     artist = "Músicas 2014",
     title = "Silent Hill",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_da6d00bc37f1",
-    station = station,
-    sound = "AMP_DA6D00BC37F1B923",
-    duration = 292,
-    artist = "Músicas 2014",
-    title = "Summer Ashes (VIP)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5ab699e6e1de",
-    station = station,
-    sound = "AMP_5AB699E6E1DEBCC5",
-    duration = 280,
-    artist = "Músicas 2014",
-    title = "Terravita – We Are Alive",
 })
 
 ABRRadio.registerSong({
@@ -6403,84 +2884,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_86a92147d4fa",
-    station = station,
-    sound = "AMP_86A92147D4FA9D39",
-    duration = 275,
-    artist = "Músicas 2014",
-    title = "The Enigma TNG-Monster Killer",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b33ed27da09b",
-    station = station,
-    sound = "AMP_B33ED27DA09B2ADE",
-    duration = 364,
-    artist = "Músicas 2014",
-    title = "The Prophet &amp;amp; Headhunterz-Summer of Hardstyle",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a96c1ed2c312",
-    station = station,
-    sound = "AMP_A96C1ED2C3124F7A",
-    duration = 311,
-    artist = "Músicas 2014",
-    title = "The Sound Of Violence Tha Trickaz (Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_fa538c8cc380",
     station = station,
     sound = "AMP_FA538C8CC3801C8C",
     duration = 223,
     artist = "Músicas 2014",
     title = "Way We Ball (Crizzly Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5d624aa3405d",
-    station = station,
-    sound = "AMP_5D624AA3405DA749",
-    duration = 277,
-    artist = "Músicas 2014",
-    title = "We Are One",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_818999e0118e",
-    station = station,
-    sound = "AMP_818999E0118EF2E7",
-    duration = 255,
-    artist = "Naeleck",
-    title = "Agaru feat.Bandee (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_02cefffab311",
-    station = station,
-    sound = "AMP_02CEFFFAB311C4CE",
-    duration = 376,
-    artist = "Nari & Milani",
-    title = "Atom (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_77e8c03388f3",
-    station = station,
-    sound = "AMP_77E8C03388F34B90",
-    duration = 353,
-    artist = "Nari & Milani",
-    title = "Patriots (Atik Festival Edit-Bootleg)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_aa73bccf1b0f",
-    station = station,
-    sound = "AMP_AA73BCCF1B0F1FE4",
-    duration = 330,
-    artist = "Navi G.",
-    title = "A Nightmare On Elm Street v3.0 (Original Mix)",
 })
 
 ABRRadio.registerSong({
@@ -6493,57 +2902,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_8639c27e4d2f",
-    station = station,
-    sound = "AMP_8639C27E4D2FBAA1",
-    duration = 422,
-    artist = "Neelix",
-    title = "Disco Decay (Felguk Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fb6d326cbf0a",
-    station = station,
-    sound = "AMP_FB6D326CBF0A0E56",
-    duration = 470,
-    artist = "Neelix",
-    title = "Sunshine (OriginalMix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_120417838ec5",
-    station = station,
-    sound = "AMP_120417838EC524ED",
-    duration = 252,
-    artist = "Nelly",
-    title = "Just A Dream (Braincreator Sexy Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_f454633ba5f1",
     station = station,
     sound = "AMP_F454633BA5F1591A",
     duration = 237,
     artist = "Nero",
     title = "Crush On You (Knife Party Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_473e767e569e",
-    station = station,
-    sound = "AMP_473E767E569E0A23",
-    duration = 295,
-    artist = "Nero",
-    title = "Guilt (VIP Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0941a23ceee5",
-    station = station,
-    sound = "AMP_0941A23CEEE540D8",
-    duration = 268,
-    artist = "Nick Corline",
-    title = "Sweet Dreams",
 })
 
 ABRRadio.registerSong({
@@ -6562,24 +2926,6 @@ ABRRadio.registerSong({
     duration = 219,
     artist = "Nickelback",
     title = "If Everyone Cared",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_323e9c1e5d81",
-    station = station,
-    sound = "AMP_323E9C1E5D81E68F",
-    duration = 307,
-    artist = "Nicola Fasano ft. Pat-Rich",
-    title = "75. Brazil Street",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_72c6b9447cc2",
-    station = station,
-    sound = "AMP_72C6B9447CC2FB7F",
-    duration = 357,
-    artist = "Nika Belaya & Greysound",
-    title = "Zazhigaem (Greysound Remix)",
 })
 
 ABRRadio.registerSong({
@@ -6616,24 +2962,6 @@ ABRRadio.registerSong({
     duration = 233,
     artist = "Nirvana",
     title = "All Apologies__1536c5c67b0f",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3a0f0dd23bb5",
-    station = station,
-    sound = "AMP_3A0F0DD23BB52276",
-    duration = 277,
-    artist = "Nirvana",
-    title = "Aneurysm",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_efd4e0f7c0ab",
-    station = station,
-    sound = "AMP_EFD4E0F7C0AB1D7C",
-    duration = 277,
-    artist = "Nirvana",
-    title = "Aneurysm__110b1dffc9cf",
 })
 
 ABRRadio.registerSong({
@@ -6814,24 +3142,6 @@ ABRRadio.registerSong({
     duration = 252,
     artist = "Nirvana",
     title = "Frances Farmer Will Have Her Revenge On Seattle",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f5e7504d1ee2",
-    station = station,
-    sound = "AMP_F5E7504D1EE29B8F",
-    duration = 282,
-    artist = "Nirvana",
-    title = "Heart-Shaped Box",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_95090aedd2b2",
-    station = station,
-    sound = "AMP_95090AEDD2B215F5",
-    duration = 282,
-    artist = "Nirvana",
-    title = "Heart-Shaped Box__4c5d8cb163d7",
 })
 
 ABRRadio.registerSong({
@@ -7105,24 +3415,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_318e73dd9853",
-    station = station,
-    sound = "AMP_318E73DD9853E18A",
-    duration = 294,
-    artist = "Nirvana",
-    title = "Radio Friendly Unit Shifter",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ec3e859c82b0",
-    station = station,
-    sound = "AMP_EC3E859C82B0EB5A",
-    duration = 294,
-    artist = "Nirvana",
-    title = "Radio Friendly Unit Shifter__d8c75a138585",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_5167913735e3",
     station = station,
     sound = "AMP_5167913735E339F1",
@@ -7228,24 +3520,6 @@ ABRRadio.registerSong({
     duration = 135,
     artist = "Nirvana",
     title = "Sliver__0cfc0c7588c7",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_11788b56d140",
-    station = station,
-    sound = "AMP_11788B56D140674B",
-    duration = 302,
-    artist = "Nirvana",
-    title = "Smells Like Teen Spirit",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8ed0187eefd1",
-    station = station,
-    sound = "AMP_8ED0187EEFD19C3C",
-    duration = 302,
-    artist = "Nirvana",
-    title = "Smells Like Teen Spirit__c9588d1abc73",
 })
 
 ABRRadio.registerSong({
@@ -7375,24 +3649,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b9b07cb197dc",
-    station = station,
-    sound = "AMP_B9B07CB197DC9897",
-    duration = 307,
-    artist = "Nirvana",
-    title = "Where Did You Sleep Last Night",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d6c884883ead",
-    station = station,
-    sound = "AMP_D6C884883EAD0463",
-    duration = 307,
-    artist = "Nirvana",
-    title = "Where Did You Sleep Last Night__4ddd3d4dec92",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_51b85cbec44b",
     station = station,
     sound = "AMP_51B85CBEC44B53DC",
@@ -7420,51 +3676,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_7a9b2a7bddde",
-    station = station,
-    sound = "AMP_7A9B2A7BDDDE354E",
-    duration = 324,
-    artist = "Noble",
-    title = "Skuff One (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ea2c201b70d1",
-    station = station,
-    sound = "AMP_EA2C201B70D1668E",
-    duration = 314,
-    artist = "Nordic Stars",
-    title = "Tell Me Why Electro Banger Club",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fdd0e5eb3e91",
-    station = station,
-    sound = "AMP_FDD0E5EB3E912898",
-    duration = 3978,
-    artist = "Nostalgia",
-    title = "January 2012 Mix (FINAL)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3b702870e932",
-    station = station,
-    sound = "AMP_3B702870E9320E1F",
-    duration = 346,
-    artist = "O-Zone",
-    title = "Despre Tine (Prezioso Feat. Marvin Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c835a5acd0a7",
-    station = station,
-    sound = "AMP_C835A5ACD0A7D3B2",
-    duration = 336,
-    artist = "O-Zone",
-    title = "Dragostea Din Tei (Gabry Ponte Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_ce909395ed38",
     station = station,
     sound = "AMP_CE909395ED3811A5",
@@ -7480,78 +3691,6 @@ ABRRadio.registerSong({
     duration = 259,
     artist = "Oasis",
     title = "Wonderwall",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2ee66da438b5",
-    station = station,
-    sound = "AMP_2EE66DA438B50BE2",
-    duration = 371,
-    artist = "Old school",
-    title = "charlee-boy like you vinylshakers",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a90d153fb8af",
-    station = station,
-    sound = "AMP_A90D153FB8AF22D0",
-    duration = 396,
-    artist = "Old school",
-    title = "Heartless (DJ Kue Klub Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b60e90216317",
-    station = station,
-    sound = "AMP_B60E902163175805",
-    duration = 328,
-    artist = "Old school",
-    title = "sucker (modo remix) DJ cali",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2c43810a5209",
-    station = station,
-    sound = "AMP_2C43810A5209CE34",
-    duration = 271,
-    artist = "One Republic ft. Timbaland",
-    title = "Apologize (Summer Hits 6)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_baea7ea54511",
-    station = station,
-    sound = "AMP_BAEA7EA54511ECC7",
-    duration = 374,
-    artist = "Organ Donors",
-    title = "NuSkool Sound (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a42b3ea7777f",
-    station = station,
-    sound = "AMP_A42B3EA7777F1BD7",
-    duration = 255,
-    artist = "Oriente",
-    title = "Máximo Respeito (part. Vitão Totequin)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f7b3d755e2a1",
-    station = station,
-    sound = "AMP_F7B3D755E2A1FB65",
-    duration = 350,
-    artist = "Orlando Voorn",
-    title = "Paco Di Bangos World (Deadmau5 Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ab057430ff47",
-    station = station,
-    sound = "AMP_AB057430FF47DBD0",
-    duration = 331,
-    artist = "Other Ego",
-    title = "Dynamite David May (Remix)",
 })
 
 ABRRadio.registerSong({
@@ -7573,24 +3712,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_8c58fe183c34",
-    station = station,
-    sound = "AMP_8C58FE183C34CCA8",
-    duration = 331,
-    artist = "Palisades",
-    title = "High & Low (Ridvan Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f5b3b79f3fcf",
-    station = station,
-    sound = "AMP_F5B3B79F3FCFDAF6",
-    duration = 266,
-    artist = "Paramore",
-    title = "Decode",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_07470712983d",
     station = station,
     sound = "AMP_07470712983D0F12",
@@ -7600,30 +3721,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_cfa37aefc1e6",
-    station = station,
-    sound = "AMP_CFA37AEFC1E66831",
-    duration = 381,
-    artist = "Paranormal attack",
-    title = "the pill",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_43672296adce",
     station = station,
     sound = "AMP_43672296ADCECEFD",
     duration = 202,
     artist = "Patric Brown",
     title = "When We Move (Original Mix) HD",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7fb8b29e273b",
-    station = station,
-    sound = "AMP_7FB8B29E273BDC93",
-    duration = 387,
-    artist = "Patric Mcfly",
-    title = "Teenage Dirthouse (Djs From Mars Remix)",
 })
 
 ABRRadio.registerSong({
@@ -7645,30 +3748,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b662aab42699",
-    station = station,
-    sound = "AMP_B662AAB42699E7C7",
-    duration = 278,
-    artist = "Patrick Horla",
-    title = "Mania de Maníaco",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_6828a7cba4f7",
     station = station,
     sound = "AMP_6828A7CBA4F78AB0",
     duration = 177,
     artist = "Patrick Horla",
     title = "Não É Pra Puta (Nao E Pra Puta)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d2d745f673cb",
-    station = station,
-    sound = "AMP_D2D745F673CB64F4",
-    duration = 267,
-    artist = "Patrick Horla",
-    title = "O Bandido da Lupa Vermelha",
 })
 
 ABRRadio.registerSong({
@@ -7699,48 +3784,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_1d7ec57610d0",
-    station = station,
-    sound = "AMP_1D7EC57610D0F5FA",
-    duration = 257,
-    artist = "Patrick Horla 07",
-    title = "A Seita",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_e2468b0e11a4",
     station = station,
     sound = "AMP_E2468B0E11A4CAF8",
     duration = 217,
     artist = "Pegboard Nerds",
     title = "Bassline Kickin (Silverback Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_54b48f8d945d",
-    station = station,
-    sound = "AMP_54B48F8D945DB4E8",
-    duration = 304,
-    artist = "Pharrell Williams Uffie",
-    title = "Add Suv Dazoo At Night Master",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_90c05d934872",
-    station = station,
-    sound = "AMP_90C05D934872AC16",
-    duration = 493,
-    artist = "Philippe Rochard",
-    title = "Survivors of Harstyle (Showtek mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8a97681784b3",
-    station = station,
-    sound = "AMP_8A97681784B3EA89",
-    duration = 340,
-    artist = "Picco ft. DJs From Mars",
-    title = "Cant Come Home (DJs from Mars Club Mix)",
 })
 
 ABRRadio.registerSong({
@@ -7789,51 +3838,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9f79bab0630d",
-    station = station,
-    sound = "AMP_9F79BAB0630D6BA7",
-    duration = 390,
-    artist = "Planet Patrol",
-    title = "Dont Stop the Rock Fast Foot (Remix 2010)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f43b599f6772",
-    station = station,
-    sound = "AMP_F43B599F6772F490",
-    duration = 469,
-    artist = "Pop Art",
-    title = "Trance Maniac Audioload Music",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_474f1cbfb052",
-    station = station,
-    sound = "AMP_474F1CBFB052D195",
-    duration = 318,
-    artist = "Porter Robinson",
-    title = "The Wildcat (Paraxe Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_81ec6936176e",
-    station = station,
-    sound = "AMP_81EC6936176E397C",
-    duration = 431,
-    artist = "Porter Robinson Lazy Rich ft. Sue Cho",
-    title = "Hello (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_47f71a8fb977",
-    station = station,
-    sound = "AMP_47F71A8FB977454C",
-    duration = 289,
-    artist = "Privin Reznik pres MASHA",
-    title = "Goroskop (TF Project Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_4e02129e4eea",
     station = station,
     sound = "AMP_4E02129E4EEA1159",
@@ -7849,15 +3853,6 @@ ABRRadio.registerSong({
     duration = 259,
     artist = "projota rashid e emicida",
     title = "nova ordem",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bf1a0f8bdc63",
-    station = station,
-    sound = "AMP_BF1A0F8BDC635E58",
-    duration = 263,
-    artist = "Psy 4 de la rime",
-    title = "Les cités d'or",
 })
 
 ABRRadio.registerSong({
@@ -7888,75 +3883,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_2852a7a5c69d",
-    station = station,
-    sound = "AMP_2852A7A5C69D4361",
-    duration = 290,
-    artist = "Puma Scorz",
-    title = "Free Step (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8e05f4891d9b",
-    station = station,
-    sound = "AMP_8E05F4891D9B1C80",
-    duration = 535,
-    artist = "Queen ft. Chuckie ft. LMFAO ft. Chris Kaeser",
-    title = "We Will Rock Ibiza In The House (DJ Range Bootleg)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_23265e556f30",
-    station = station,
-    sound = "AMP_23265E556F30553C",
-    duration = 355,
-    artist = "R.Kelly ft. Ludacris Kid Rock",
-    title = "Rock Star Cool Project (Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_a20ee9ae9ddf",
     station = station,
     sound = "AMP_A20EE9AE9DDF4E22",
     duration = 207,
     artist = "RafaelRodrigoFS",
     title = "Technology (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_22984a02ee8c",
-    station = station,
-    sound = "AMP_22984A02EE8CB9EE",
-    duration = 302,
-    artist = "Rain Of Brass Petals",
-    title = "Three Vocals Edit (Bonus Track)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_dfdcb0c58d0a",
-    station = station,
-    sound = "AMP_DFDCB0C58D0AFAE8",
-    duration = 374,
-    artist = "RAMADA",
-    title = "CLAP YOUR HANDS (MMARCELLO Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7cb229dfa7fc",
-    station = station,
-    sound = "AMP_7CB229DFA7FC94EE",
-    duration = 315,
-    artist = "Ramada",
-    title = "Stand up (Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5f899f66fe61",
-    station = station,
-    sound = "AMP_5F899F66FE61A943",
-    duration = 484,
-    artist = "Rebolation",
-    title = "Let yourself go (Ticon Remix)",
 })
 
 ABRRadio.registerSong({
@@ -7987,30 +3919,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9ad9de383a78",
-    station = station,
-    sound = "AMP_9AD9DE383A782FFB",
-    duration = 303,
-    artist = "Recess",
-    title = "DJ Easy My Mind",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_5e1478ba9aaa",
     station = station,
     sound = "AMP_5E1478BA9AAA437F",
     duration = 206,
     artist = "Recess",
     title = "Doompy Poop",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f2a3928a1a9f",
-    station = station,
-    sound = "AMP_F2A3928A1A9FF818",
-    duration = 342,
-    artist = "Recess",
-    title = "Fire Away",
 })
 
 ABRRadio.registerSong({
@@ -8023,15 +3937,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_c6f65500832f",
-    station = station,
-    sound = "AMP_C6F65500832FCD87",
-    duration = 259,
-    artist = "Recess",
-    title = "Ragga Bomb",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_b23dee225a96",
     station = station,
     sound = "AMP_B23DEE225A96F09C",
@@ -8041,57 +3946,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_a4d8f59f4b5e",
-    station = station,
-    sound = "AMP_A4D8F59F4B5E17F4",
-    duration = 291,
-    artist = "Recess",
-    title = "Stranger",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_a25323488589",
     station = station,
     sound = "AMP_A25323488589EA0F",
     duration = 230,
     artist = "Recess",
     title = "Try It Out (Neon Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e210b9e13708",
-    station = station,
-    sound = "AMP_E210B9E13708846A",
-    duration = 297,
-    artist = "Redial",
-    title = "The Boss (Martis Kaneem Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0e2cab1b61d9",
-    station = station,
-    sound = "AMP_0E2CAB1B61D9521E",
-    duration = 3262,
-    artist = "Remersa de 2017",
-    title = "ADRENALINE SET 2016",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3b6bfe1a701a",
-    station = station,
-    sound = "AMP_3B6BFE1A701A7681",
-    duration = 364,
-    artist = "Remersa de 2017",
-    title = "Drop N Roll (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e3ec5a6d040e",
-    station = station,
-    sound = "AMP_E3EC5A6D040E3EA8",
-    duration = 3261,
-    artist = "Remersa de 2017",
-    title = "New Set Adrenaline 2017",
 })
 
 ABRRadio.registerSong({
@@ -8122,66 +3982,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_51cdc709faed",
-    station = station,
-    sound = "AMP_51CDC709FAED4C45",
-    duration = 297,
-    artist = "Rihanna",
-    title = "Take a Bow (summer eletro hits 6)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_944aa0888af7",
     station = station,
     sound = "AMP_944AA0888AF7425C",
     duration = 254,
     artist = "Rihanna",
     title = "Where Have You Been",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c001b4c72201",
-    station = station,
-    sound = "AMP_C001B4C7220175E8",
-    duration = 341,
-    artist = "rio",
-    title = "shine on (mondo remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_93213cac43ae",
-    station = station,
-    sound = "AMP_93213CAC43AE13BC",
-    duration = 353,
-    artist = "Rising Dust",
-    title = "Gamers Unite - Sample",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_136e613158dc",
-    station = station,
-    sound = "AMP_136E613158DC660C",
-    duration = 347,
-    artist = "Robert M ft. Dirty Rush",
-    title = "Super Bomb Cherry Coke (Fuzzy Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7372a28e8a6c",
-    station = station,
-    sound = "AMP_7372A28E8A6C7B77",
-    duration = 292,
-    artist = "Robokids",
-    title = "Kids (Paramond Extended Mix) (HQ)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3b3917f330f7",
-    station = station,
-    sound = "AMP_3B3917F330F777CB",
-    duration = 313,
-    artist = "Rocco",
-    title = "Everybody 2009 (Cazis Slowly Remix)",
 })
 
 ABRRadio.registerSong({
@@ -8194,33 +4000,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_879d5145c86b",
-    station = station,
-    sound = "AMP_879D5145C86B356C",
-    duration = 315,
-    artist = "Rocco",
-    title = "I Don't Know 2.10 (Cherry Coke Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_394bf5a8424c",
-    station = station,
-    sound = "AMP_394BF5A8424CE6AD",
-    duration = 354,
-    artist = "Rocco",
-    title = "One, Two, Three (Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_54826760d76a",
-    station = station,
-    sound = "AMP_54826760D76ADD78",
-    duration = 420,
-    artist = "Rock a little bit ft. Pamela Falcon",
-    title = "Mondo",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_11db5b1c99d4",
     station = station,
     sound = "AMP_11DB5B1C99D4ADDC",
@@ -8230,129 +4009,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_d6bb87b134f2",
-    station = station,
-    sound = "AMP_D6BB87B134F265A1",
-    duration = 333,
-    artist = "Rudy MC",
-    title = "Rock This Club (DJs from Mars Club Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_6c94389abed5",
     station = station,
     sound = "AMP_6C94389ABED51287",
     duration = 210,
     artist = "Ruinni, Mora & Marchenisi ft. Denis J. Axi",
     title = "Paradise City",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4beecf7b3f22",
-    station = station,
-    sound = "AMP_4BEECF7B3F22217E",
-    duration = 343,
-    artist = "Ryan Riback ft. Jennifer Lissar",
-    title = "Make Me Go (Sebastien Benett Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2df07c555e62",
-    station = station,
-    sound = "AMP_2DF07C555E62AD0D",
-    duration = 516,
-    artist = "Safri duo",
-    title = "Played alive (Original extended) (Tambores Tecno)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_06ca6372b9e4",
-    station = station,
-    sound = "AMP_06CA6372B9E45C6F",
-    duration = 358,
-    artist = "Safri Duo",
-    title = "Samba Adagio",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e3f436f9538b",
-    station = station,
-    sound = "AMP_E3F436F9538B1814",
-    duration = 276,
-    artist = "Safri Duo",
-    title = "tambores tecno",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d30cbbbb00da",
-    station = station,
-    sound = "AMP_D30CBBBB00DA88B4",
-    duration = 305,
-    artist = "SaintPaul DJ",
-    title = "Get My Love (Da Brozz Extended Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_48e9c71a46f7",
-    station = station,
-    sound = "AMP_48E9C71A46F7DBA2",
-    duration = 344,
-    artist = "Scatman John",
-    title = "Scatman (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_90dcb1ef675e",
-    station = station,
-    sound = "AMP_90DCB1EF675E1C48",
-    duration = 297,
-    artist = "Schoolboy",
-    title = "Zombies Ate My Neighbours (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d9ba0cbc465b",
-    station = station,
-    sound = "AMP_D9BA0CBC465B1AFE",
-    duration = 300,
-    artist = "Scotty ft. Rudy Mc",
-    title = "There Is a Time Anady Grey Club (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b45a2415b78d",
-    station = station,
-    sound = "AMP_B45A2415B78D786B",
-    duration = 324,
-    artist = "Sean Kingston",
-    title = "Fire Burning (Cherry Coke Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ecde45a2841c",
-    station = station,
-    sound = "AMP_ECDE45A2841CC92B",
-    duration = 271,
-    artist = "Sean Paul",
-    title = "She Doesn't Mind (Mixshow Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_17fede52bde0",
-    station = station,
-    sound = "AMP_17FEDE52BDE03C7D",
-    duration = 336,
-    artist = "Sebastien Benett",
-    title = "Enter Sandman (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_df8593b4a881",
-    station = station,
-    sound = "AMP_DF8593B4A881C12C",
-    duration = 310,
-    artist = "Sebastien Benett",
-    title = "Whatz Goin On Sebastien Benett (Club Mix)",
 })
 
 ABRRadio.registerSong({
@@ -8374,15 +4036,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_08e5f71ea722",
-    station = station,
-    sound = "AMP_08E5F71EA722199B",
-    duration = 373,
-    artist = "Seconds To Mars ft. Kanye West",
-    title = "Hurricane",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_8cc6b979bd1c",
     station = station,
     sound = "AMP_8CC6B979BD1C1666",
@@ -8392,84 +4045,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b7c12a0de4c0",
-    station = station,
-    sound = "AMP_B7C12A0DE4C082BC",
-    duration = 444,
-    artist = "Sesto Sento",
-    title = "Zoombai Warriors Surfing On A Small Chapati Sound In The East Of Parvati",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ca8d1b7960e7",
-    station = station,
-    sound = "AMP_CA8D1B7960E7245C",
-    duration = 408,
-    artist = "Shaman",
-    title = "For tomorrow",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9c8cfff377b4",
-    station = station,
-    sound = "AMP_9C8CFFF377B4D93D",
-    duration = 313,
-    artist = "Shanti People",
-    title = "Tandava Blazy Gottinari (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2db9a1d6a3fe",
-    station = station,
-    sound = "AMP_2DB9A1D6A3FEB305",
-    duration = 356,
-    artist = "Shiny Toy Guns",
-    title = "Le Disko (Boys Noize Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3c514a3b876c",
-    station = station,
-    sound = "AMP_3C514A3B876CD492",
-    duration = 294,
-    artist = "Silent Hill",
-    title = "Alex Theme",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cdac46891e31",
-    station = station,
-    sound = "AMP_CDAC46891E310DB6",
-    duration = 329,
-    artist = "Silent Hill",
-    title = "Elle Theme",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_47dfdb70b855",
     station = station,
     sound = "AMP_47DFDB70B855F45D",
     duration = 366,
     artist = "Silent Hill",
     title = "One More Soul to the Call",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8ce95259a6e7",
-    station = station,
-    sound = "AMP_8CE95259A6E7ADD7",
-    duration = 333,
-    artist = "Silent Hill",
-    title = "Tender Sugar",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7bed5354284f",
-    station = station,
-    sound = "AMP_7BED5354284F99D1",
-    duration = 281,
-    artist = "Silent Hill",
-    title = "The Sacred Line",
 })
 
 ABRRadio.registerSong({
@@ -8509,15 +4090,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_fe4544d354ac",
-    station = station,
-    sound = "AMP_FE4544D354ACFC36",
-    duration = 274,
-    artist = "silverchair-neon ballroom-1999",
-    title = "silverchair-black tangled heart",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_36f4ac9f369c",
     station = station,
     sound = "AMP_36F4AC9F369C8369",
@@ -8536,30 +4108,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_843108d451ef",
-    station = station,
-    sound = "AMP_843108D451EF4DA2",
-    duration = 362,
-    artist = "silverchair-neon ballroom-1999",
-    title = "silverchair-emotion sickness",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_649cc77f412a",
     station = station,
     sound = "AMP_649CC77F412A09EC",
     duration = 241,
     artist = "silverchair-neon ballroom-1999",
     title = "silverchair-miss you love",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4a83fea80661",
-    station = station,
-    sound = "AMP_4A83FEA806610A4C",
-    duration = 274,
-    artist = "silverchair-neon ballroom-1999",
-    title = "silverchair-paint pastel princess",
 })
 
 ABRRadio.registerSong({
@@ -8590,15 +4144,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_fed80920a50d",
-    station = station,
-    sound = "AMP_FED80920A50D9F7A",
-    duration = 319,
-    artist = "silverchair-neon ballroom-1999",
-    title = "silverchair-steam will rise",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_25bf837850f7",
     station = station,
     sound = "AMP_25BF837850F7157B",
@@ -8617,120 +4162,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_82a22662e6a0",
-    station = station,
-    sound = "AMP_82A22662E6A0FFC7",
-    duration = 399,
-    artist = "Skanek",
-    title = "Focus 2011 (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c897f1b0d3c6",
-    station = station,
-    sound = "AMP_C897F1B0D3C68C5D",
-    duration = 304,
-    artist = "Skanek",
-    title = "Sehzinho (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a5caec5026f8",
-    station = station,
-    sound = "AMP_A5CAEC5026F8783D",
-    duration = 458,
-    artist = "Skasi",
-    title = "tuning",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cf25212eefc6",
-    station = station,
-    sound = "AMP_CF25212EEFC6136F",
-    duration = 402,
-    artist = "Skazi",
-    title = "Hello Moto",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_968d31d32ff3",
     station = station,
     sound = "AMP_968D31D32FF37D89",
     duration = 230,
     artist = "Skrillex & Alvin Risk",
     title = "Try It Out (Neon Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3c01fe6df715",
-    station = station,
-    sound = "AMP_3C01FE6DF715E712",
-    duration = 332,
-    artist = "Skrillex & The Doors",
-    title = "Breakn' A Sweat (Zedd Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_9f6bed955c61",
-    station = station,
-    sound = "AMP_9F6BED955C61E033",
-    duration = 341,
-    artist = "Skrillex",
-    title = "All I Ask of You (with Penny)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_22f3dc85f0eb",
-    station = station,
-    sound = "AMP_22F3DC85F0EB6145",
-    duration = 305,
-    artist = "Skrillex",
-    title = "Cat Rats (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fb4584448f0e",
-    station = station,
-    sound = "AMP_FB4584448F0EB909",
-    duration = 262,
-    artist = "Skrillex",
-    title = "First Of The Year (Equinox)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bc6f35d65041",
-    station = station,
-    sound = "AMP_BC6F35D65041D6F4",
-    duration = 338,
-    artist = "Skrillex",
-    title = "Fucking Die (Cooper Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4f166fb85949",
-    station = station,
-    sound = "AMP_4F166FB8594984B0",
-    duration = 282,
-    artist = "Skrillex",
-    title = "Kill Everybody (Bare Noize remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e9f931b780d9",
-    station = station,
-    sound = "AMP_E9F931B780D947E0",
-    duration = 298,
-    artist = "Skrillex",
-    title = "Kill Everybody (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_27298f4b1c3f",
-    station = station,
-    sound = "AMP_27298F4B1C3F5588",
-    duration = 298,
-    artist = "Skrillex",
-    title = "Kill Everybody",
 })
 
 ABRRadio.registerSong({
@@ -8743,48 +4180,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_cc773c3b2bf3",
-    station = station,
-    sound = "AMP_CC773C3B2BF3CCA8",
-    duration = 285,
-    artist = "Skrillex",
-    title = "Rock N' Roll (Will Take You to the Mountain)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6122d71a31a6",
-    station = station,
-    sound = "AMP_6122D71A31A63AF7",
-    duration = 284,
-    artist = "Skrillex",
-    title = "Ruffneck (Flex)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_dfe843097a55",
     station = station,
     sound = "AMP_DFE843097A55707D",
     duration = 227,
     artist = "Skrillex",
     title = "Ruffneck (FULL Flex)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e2274e7d2993",
-    station = station,
-    sound = "AMP_E2274E7D2993504A",
-    duration = 292,
-    artist = "Skrillex",
-    title = "Scary Monsters And Nice Sprites (Dirtyphonics Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_2a1539d7a426",
-    station = station,
-    sound = "AMP_2A1539D7A42684DA",
-    duration = 484,
-    artist = "Skrillex",
-    title = "Scary Monsters And Nice Sprites (Kaskade Remix)",
 })
 
 ABRRadio.registerSong({
@@ -8812,15 +4213,6 @@ ABRRadio.registerSong({
     duration = 234,
     artist = "Skrillex",
     title = "Scary Monsters And Nice Sprites (The Juggernaut Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_6c6a8b6037ac",
-    station = station,
-    sound = "AMP_6C6A8B6037ACCCA7",
-    duration = 358,
-    artist = "Skrillex",
-    title = "Scary Monsters and Nice Sprites (Zedd remix)",
 })
 
 ABRRadio.registerSong({
@@ -8869,15 +4261,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_082ed6185787",
-    station = station,
-    sound = "AMP_082ED6185787D2CA",
-    duration = 390,
-    artist = "Skrillex",
-    title = "With Your Friends (Long Drive)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_8620d5d270d1",
     station = station,
     sound = "AMP_8620D5D270D15688",
@@ -8914,57 +4297,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_41f01218cd6b",
-    station = station,
-    sound = "AMP_41F01218CD6BE710",
-    duration = 286,
-    artist = "Skrillex ft. Sirah",
-    title = "Weekends",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_acf55149349c",
-    station = station,
-    sound = "AMP_ACF55149349C0E6C",
-    duration = 279,
-    artist = "slipknot",
-    title = "Before i Forget",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_2edf9c6d569e",
     station = station,
     sound = "AMP_2EDF9C6D569E61CE",
     duration = 206,
     artist = "Slipknot",
     title = "Psychosocial",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_959ce4fdd137",
-    station = station,
-    sound = "AMP_959CE4FDD137B4DD",
-    duration = 316,
-    artist = "Slipknot",
-    title = "Vendetta",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c0597976ec73",
-    station = station,
-    sound = "AMP_C0597976EC73F074",
-    duration = 348,
-    artist = "SMF",
-    title = "HAHAHA",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_402a2bf47195",
-    station = station,
-    sound = "AMP_402A2BF471953E29",
-    duration = 273,
-    artist = "snow",
-    title = "informer",
 })
 
 ABRRadio.registerSong({
@@ -9121,15 +4459,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_29a5e715c76b",
-    station = station,
-    sound = "AMP_29A5E715C76B73AA",
-    duration = 279,
-    artist = "Square Heads",
-    title = "Happy 2008 (Summer electro hits 6)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_34104105968a",
     station = station,
     sound = "AMP_34104105968AAE74",
@@ -9157,24 +4486,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_557653b72f3c",
-    station = station,
-    sound = "AMP_557653B72F3CCA7C",
-    duration = 322,
-    artist = "Steve Aoki ft. Lil Jon & Chiddy Bang",
-    title = "Emergency (Laidback Luke Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fee5fe470361",
-    station = station,
-    sound = "AMP_FEE5FE470361D65D",
-    duration = 348,
-    artist = "Stream Dance Project",
-    title = "Mortal Rave All Kombat (Original Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_dcde126a5bd1",
     station = station,
     sound = "AMP_DCDE126A5BD10B6E",
@@ -9193,24 +4504,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_aff8f56f276c",
-    station = station,
-    sound = "AMP_AFF8F56F276C5958",
-    duration = 348,
-    artist = "Sunblock ft. Sandy",
-    title = "Baby Baby 2007 (Frisco Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_71bfa7bef1fa",
-    station = station,
-    sound = "AMP_71BFA7BEF1FA5190",
-    duration = 386,
-    artist = "SunGirl",
-    title = "Bring it Back",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_2a6dc14c33da",
     station = station,
     sound = "AMP_2A6DC14C33DACA7E",
@@ -9226,42 +4519,6 @@ ABRRadio.registerSong({
     duration = 233,
     artist = "Supersonik",
     title = "Crazy Bells (DJ Cargo And D-Verse Radio Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_89f342855348",
-    station = station,
-    sound = "AMP_89F34285534844BE",
-    duration = 291,
-    artist = "Sway",
-    title = "Level Up (Sigma Full Vocal Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0252ef3ca7c8",
-    station = station,
-    sound = "AMP_0252EF3CA7C831D1",
-    duration = 436,
-    artist = "swedish house mafia",
-    title = "one (victor varga remix) 323",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ea8b04cef1e0",
-    station = station,
-    sound = "AMP_EA8B04CEF1E03D68",
-    duration = 354,
-    artist = "Swedish House Mafia ft. Knife Party",
-    title = "Antidote (Tommy Trash Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_81c39c8cd1be",
-    station = station,
-    sound = "AMP_81C39C8CD1BEC594",
-    duration = 417,
-    artist = "Swedish House Mafia ft. Pharrel",
-    title = "One",
 })
 
 ABRRadio.registerSong({
@@ -9310,39 +4567,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_047a5e4a3b39",
-    station = station,
-    sound = "AMP_047A5E4A3B390729",
-    duration = 301,
-    artist = "T.i ft. justin timbelake",
-    title = "dead and gone",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_b3a3a74eeb5c",
     station = station,
     sound = "AMP_B3A3A74EEB5C45E0",
     duration = 229,
     artist = "Taio Cruz ft. Ludacris",
     title = "Break Your Heart (Mixin Marc & Tony Svejda Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c3e61c217aac",
-    station = station,
-    sound = "AMP_C3E61C217AAC41E0",
-    duration = 372,
-    artist = "Tatanka Pres J Hiroshy",
-    title = "Showtime (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_1717aa829463",
-    station = station,
-    sound = "AMP_1717AA82946356CB",
-    duration = 384,
-    artist = "TBA",
-    title = "jingle bells (Club VD remix)",
 })
 
 ABRRadio.registerSong({
@@ -9355,42 +4585,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_853544404824",
-    station = station,
-    sound = "AMP_853544404824AEF9",
-    duration = 282,
-    artist = "Tenth Level Tauren Chieftain",
-    title = "Power of the Horde",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_fc035909d523",
-    station = station,
-    sound = "AMP_FC035909D523A9B3",
-    duration = 256,
-    artist = "Teriyaki Boyz",
-    title = "Tokyo Drift",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8e649aa706f6",
-    station = station,
-    sound = "AMP_8E649AA706F673A4",
-    duration = 3687,
-    artist = "thales dumbra live",
-    title = "maravilhosa recife!",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_7136e402efac",
-    station = station,
-    sound = "AMP_7136E402EFAC318C",
-    duration = 325,
-    artist = "The Coolbreezers",
-    title = "Spies (DJ's From Mars Club Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_49a68f661059",
     station = station,
     sound = "AMP_49A68F6610591C29",
@@ -9400,30 +4594,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_22426bca9b6a",
-    station = station,
-    sound = "AMP_22426BCA9B6AF12C",
-    duration = 390,
-    artist = "The Henchmen, Krista Richards, Ivan Perea",
-    title = "Bring Love To Life (Tony Romera Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_b76a6161af6d",
     station = station,
     sound = "AMP_B76A6161AF6DC09E",
     duration = 223,
     artist = "The Hives",
     title = "Tick tick boom",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_e12f2669bcd3",
-    station = station,
-    sound = "AMP_E12F2669BCD3D9F8",
-    duration = 309,
-    artist = "The Mastertrons",
-    title = "Attack The Train (Drivepilot Remix)",
 })
 
 ABRRadio.registerSong({
@@ -9445,15 +4621,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_419633f0085b",
-    station = station,
-    sound = "AMP_419633F0085B0093",
-    duration = 365,
-    artist = "The Potbelleez",
-    title = "Hello Neon Stereo (Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_f52e5fb22c6c",
     station = station,
     sound = "AMP_F52E5FB22C6CB7B6",
@@ -9469,33 +4636,6 @@ ABRRadio.registerSong({
     duration = 207,
     artist = "The Real Booty Babes",
     title = "Played Alive (Electro Banger Radio Edit)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b270b26bab57",
-    station = station,
-    sound = "AMP_B270B26BAB57EB86",
-    duration = 385,
-    artist = "The Str8jackets & Sam Obernik",
-    title = "Love And Oxygen (DubVision Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b02df45fd9d5",
-    station = station,
-    sound = "AMP_B02DF45FD9D57846",
-    duration = 316,
-    artist = "The Wanted",
-    title = "Chasing the Sun (Hardwell Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bf26af23946c",
-    station = station,
-    sound = "AMP_BF26AF23946C5AAA",
-    duration = 312,
-    artist = "Thomas Newson",
-    title = "Pallaroid (Original Mix)",
 })
 
 ABRRadio.registerSong({
@@ -9523,15 +4663,6 @@ ABRRadio.registerSong({
     duration = 168,
     artist = "Three Days Grace",
     title = "Are You Ready",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ddaaec671b07",
-    station = station,
-    sound = "AMP_DDAAEC671B07CF92",
-    duration = 268,
-    artist = "Three Days Grace",
-    title = "Burn",
 })
 
 ABRRadio.registerSong({
@@ -9589,15 +4720,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_06e5d1af75e8",
-    station = station,
-    sound = "AMP_06E5D1AF75E8762A",
-    duration = 350,
-    artist = "Timbaland ft. One Republic",
-    title = "Apologize (RemiX TioGui)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_d69f7ec85e2f",
     station = station,
     sound = "AMP_D69F7EC85E2F20A9",
@@ -9625,75 +4747,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_ffacfaa30d70",
-    station = station,
-    sound = "AMP_FFACFAA30D7071C0",
-    duration = 495,
-    artist = "Trance Generators",
-    title = "Do U Wanna Balloon (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_166ac511510a",
-    station = station,
-    sound = "AMP_166AC511510AD66D",
-    duration = 388,
-    artist = "Tu pac & Dr. dre",
-    title = "california love",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3eb18ba30130",
-    station = station,
-    sound = "AMP_3EB18BA30130D0D5",
-    duration = 247,
-    artist = "Tu pac & snoop dog",
-    title = "gangsta party",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_363f5c8372c3",
-    station = station,
-    sound = "AMP_363F5C8372C3902D",
-    duration = 261,
-    artist = "Tu pac",
-    title = "i get around",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_c15eae2d14d3",
-    station = station,
-    sound = "AMP_C15EAE2D14D36A72",
-    duration = 297,
-    artist = "Tu pac",
-    title = "only god can judge me",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_b016e2020293",
-    station = station,
-    sound = "AMP_B016E2020293B2EC",
-    duration = 286,
-    artist = "Tube Tonic And DJ Shandar",
-    title = "Brainstorm (Club Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_9dd43fdab23e",
     station = station,
     sound = "AMP_9DD43FDAB23EC9E2",
     duration = 240,
     artist = "Tut Tut Child",
     title = "Maelstrom",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_bc0d594ade24",
-    station = station,
-    sound = "AMP_BC0D594ADE24EEF0",
-    duration = 407,
-    artist = "Tv Rock & Zoe Badwi",
-    title = "Release Me",
 })
 
 ABRRadio.registerSong({
@@ -9712,78 +4771,6 @@ ABRRadio.registerSong({
     duration = 235,
     artist = "Ultra tech",
     title = "Perfect Jump",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4ea6c08a5ef8",
-    station = station,
-    sound = "AMP_4EA6C08A5EF8DF52",
-    duration = 342,
-    artist = "Under Construction",
-    title = "In My Game (Chrizz Luvly Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_8f8289a0f9f9",
-    station = station,
-    sound = "AMP_8F8289A0F9F9751D",
-    duration = 417,
-    artist = "Underworld",
-    title = "Ring Road (Sumer eletro Hits 6)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_a80bb1dcdde1",
-    station = station,
-    sound = "AMP_A80BB1DCDDE1DBFC",
-    duration = 408,
-    artist = "Unknown Artist",
-    title = "Ali Nadem Electro Champion L M H Project Alves Prod (Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_ee55f9493d53",
-    station = station,
-    sound = "AMP_EE55F9493D5360DF",
-    duration = 411,
-    artist = "Unknown Artist",
-    title = "Bad Boys (Klaas & Vandalism Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f88c118f7459",
-    station = station,
-    sound = "AMP_F88C118F745924E3",
-    duration = 3895,
-    artist = "Unknown Artist",
-    title = "Broken Box @ Live set mix 3",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_d464131d7638",
-    station = station,
-    sound = "AMP_D464131D7638C7F4",
-    duration = 3895,
-    artist = "Unknown Artist",
-    title = "Broken Box @ Live set mix 3__d4c290aaeae7",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_058d579f244f",
-    station = station,
-    sound = "AMP_058D579F244F0BB6",
-    duration = 281,
-    artist = "Unknown Artist",
-    title = "Cobwebs (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_0fd0edf67ec2",
-    station = station,
-    sound = "AMP_0FD0EDF67EC28031",
-    duration = 369,
-    artist = "Unknown Artist",
-    title = "Cone Crew Diretoria-Religião do Foda-se",
 })
 
 ABRRadio.registerSong({
@@ -9823,30 +4810,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_1d2fe60843b8",
-    station = station,
-    sound = "AMP_1D2FE60843B8BB48",
-    duration = 336,
-    artist = "Unknown Artist",
-    title = "Faixa 13 Summer elet",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_7035837b877e",
     station = station,
     sound = "AMP_7035837B877EF43A",
     duration = 237,
     artist = "Unknown Artist",
     title = "Faixa 2 Summer eletro Hits 2",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4c5ced3c0929",
-    station = station,
-    sound = "AMP_4C5CED3C09299320",
-    duration = 300,
-    artist = "Unknown Artist",
-    title = "Faixa 6 Summer eletro hits 2",
 })
 
 ABRRadio.registerSong({
@@ -9859,24 +4828,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_df56451e61b2",
-    station = station,
-    sound = "AMP_DF56451E61B2AFFC",
-    duration = 293,
-    artist = "Unknown Artist",
-    title = "Fergie-Fergalicius",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_86b5d1e186d7",
-    station = station,
-    sound = "AMP_86B5D1E186D784CA",
-    duration = 585,
-    artist = "Unknown Artist",
-    title = "Hardstyle Mix (Leandro)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_01608b4840d7",
     station = station,
     sound = "AMP_01608B4840D711A0",
@@ -9886,30 +4837,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_58e1b030aa6b",
-    station = station,
-    sound = "AMP_58E1B030AA6B31BB",
-    duration = 291,
-    artist = "Unknown Artist",
-    title = "I Need You Ft. Jagga (Jacob Plant Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_f8581cf7ca79",
     station = station,
     sound = "AMP_F8581CF7CA79F22F",
     duration = 211,
     artist = "Unknown Artist",
     title = "Janela da Favela",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4d7a22fa72b4",
-    station = station,
-    sound = "AMP_4D7A22FA72B47A09",
-    duration = 365,
-    artist = "Unknown Artist",
-    title = "Join Us (Muzzaik Remix)",
 })
 
 ABRRadio.registerSong({
@@ -9940,15 +4873,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_2809d4861637",
-    station = station,
-    sound = "AMP_2809D4861637DF17",
-    duration = 328,
-    artist = "Unknown Artist",
-    title = "Pitbull ft. Ne-Yo & Nayer-Give Me Everything (Tonight) (LX-Tronix Remix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_e80942aeac73",
     station = station,
     sound = "AMP_E80942AEAC734335",
@@ -9958,48 +4882,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_b942fc359742",
-    station = station,
-    sound = "AMP_B942FC359742C5E4",
-    duration = 54,
-    artist = "Unknown Artist",
-    title = "Psy",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_fe3c7ce41810",
     station = station,
     sound = "AMP_FE3C7CE418108824",
     duration = 214,
     artist = "Unknown Artist",
     title = "Rebolation Rox",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_3f53455ee0d3",
-    station = station,
-    sound = "AMP_3F53455EE0D3C8F8",
-    duration = 261,
-    artist = "Unknown Artist",
-    title = "Rebolation rox2",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5e0b02ad9348",
-    station = station,
-    sound = "AMP_5E0B02AD93489495",
-    duration = 352,
-    artist = "Unknown Artist",
-    title = "Santa Kaya",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4d860928076c",
-    station = station,
-    sound = "AMP_4D860928076C575C",
-    duration = 4838,
-    artist = "Unknown Artist",
-    title = "Selected Episode 22",
 })
 
 ABRRadio.registerSong({
@@ -10075,24 +4963,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9f2d3a1393a9",
-    station = station,
-    sound = "AMP_9F2D3A1393A9F683",
-    duration = 365,
-    artist = "Vadim shantor & lonedog",
-    title = "running around my veins (original mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5302743ab235",
-    station = station,
-    sound = "AMP_5302743AB2355F39",
-    duration = 371,
-    artist = "Vagus",
-    title = "Mulukan (Original Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_da24cb04f4c0",
     station = station,
     sound = "AMP_DA24CB04F4C0DEF2",
@@ -10102,84 +4972,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_9604057d8bba",
-    station = station,
-    sound = "AMP_9604057D8BBA9856",
-    duration = 467,
-    artist = "Vini Vici",
-    title = "Talking With UFOs",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_29abc3048c2d",
-    station = station,
-    sound = "AMP_29ABC3048C2D7619",
-    duration = 318,
-    artist = "Wale ft. Lady Gaga",
-    title = "Chillin (Wideboys Club Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_5b67fb760fd9",
-    station = station,
-    sound = "AMP_5B67FB760FD98976",
-    duration = 258,
-    artist = "Wamdue Project",
-    title = "King Of My Castle (Chuckie Mutfakta Edit)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_baa2f5ce6a93",
-    station = station,
-    sound = "AMP_BAA2F5CE6A934DB5",
-    duration = 284,
-    artist = "WARRIORS",
-    title = "MARAKESH (Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_16cfd737001d",
-    station = station,
-    sound = "AMP_16CFD737001D4D57",
-    duration = 322,
-    artist = "WARRIORS",
-    title = "Rave Party (Extended Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_48d7fc8eb887",
-    station = station,
-    sound = "AMP_48D7FC8EB887A03B",
-    duration = 301,
-    artist = "WARRIORS",
-    title = "The Mind (Extended Mix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_677a8e3717e0",
     station = station,
     sound = "AMP_677A8E3717E03A51",
     duration = 231,
     artist = "Watch Out",
     title = "Doctor P",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_812d83467f10",
-    station = station,
-    sound = "AMP_812D83467F108A85",
-    duration = 447,
-    artist = "Werewolf",
-    title = "Azax Syndrom",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_4bf97b4bc284",
-    station = station,
-    sound = "AMP_4BF97B4BC2841286",
-    duration = 292,
-    artist = "Will.I.Am",
-    title = "Great Times",
 })
 
 ABRRadio.registerSong({
@@ -10201,42 +4999,6 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_dd4c90c80255",
-    station = station,
-    sound = "AMP_DD4C90C80255ACC5",
-    duration = 256,
-    artist = "Yana",
-    title = "Disconnection (misha zam remix) cut",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_97c6695dd55e",
-    station = station,
-    sound = "AMP_97C6695DD55E4266",
-    duration = 271,
-    artist = "Yolanda Be Cool",
-    title = "We Don't Speak Americano",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_cf5451a234df",
-    station = station,
-    sound = "AMP_CF5451A234DFD616",
-    duration = 342,
-    artist = "Yolanda Be Cool And DCUP",
-    title = "We No Speak Americano (Dirty Midget 2010 Remix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_f092f89593dc",
-    station = station,
-    sound = "AMP_F092F89593DC659D",
-    duration = 517,
-    artist = "Youre Under Control Re-Edit",
-    title = "Neelix",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_fd6a09d6f747",
     station = station,
     sound = "AMP_FD6A09D6F7478B3F",
@@ -10246,48 +5008,12 @@ ABRRadio.registerSong({
 })
 
 ABRRadio.registerSong({
-    id = "amp_song_57ba5468d053",
-    station = station,
-    sound = "AMP_57BA5468D0539F14",
-    duration = 371,
-    artist = "Zanon & Dzp",
-    title = "INDICA",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_34c8a0d2199e",
-    station = station,
-    sound = "AMP_34C8A0D2199E6F86",
-    duration = 282,
-    artist = "Zedd",
-    title = "Slam The Door (Original Mix)",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_35944290a8f5",
-    station = station,
-    sound = "AMP_35944290A8F52952",
-    duration = 315,
-    artist = "Zomboy",
-    title = "Nuclear (Hands Up) (Camson VIP Refix)",
-})
-
-ABRRadio.registerSong({
     id = "amp_song_811d4c75ec4c",
     station = station,
     sound = "AMP_811D4C75EC4CAA46",
     duration = 239,
     artist = "Zomboy",
     title = "Organ Donor",
-})
-
-ABRRadio.registerSong({
-    id = "amp_song_646545d65880",
-    station = station,
-    sound = "AMP_646545D6588086B1",
-    duration = 293,
-    artist = "Zomboy",
-    title = "Raptor",
 })
 
 -- Share audio assets, but keep separate wire IDs and playlists.
